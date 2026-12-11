@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mahmoudbatran.github.io/">
 <meta property="og:title" content="Mahmoud Batran — Analytics Engineer / Data Engineer">
-<meta property="og:description" content="6 interactive dashboards (Power BI, Metabase, custom web app) built on SAP & D365 pipelines in GCP and Fabric. Real projects, demo data.">
+<meta property="og:description" content="Analytics Engineer / Data Engineer: SAP reporting layers in Amazon Redshift, BigQuery models, Fabric pipelines, Metabase and Power BI. 8 case studies with live demo dashboards.">
 <meta property="og:image" content="https://mahmoudbatran.github.io/preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
@@ -159,6 +159,7 @@ footer{padding:30px 0;color:var(--muted);font-size:13px;text-align:center;border
 .flow li.wip{border:1px dashed rgba(251,191,36,.5);background:rgba(251,191,36,.05)}
 .flow li.wip:before{background:rgba(251,191,36,.18);color:var(--amber)}
 .cmark{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:13px;background:linear-gradient(135deg,#0f766e,#2dd4bf);color:#04121f}
+.cmark.cl{background:linear-gradient(135deg,#7c3aed,#f472b6)}
 .cmark.tw{background:linear-gradient(135deg,#1d4ed8,#60a5fa)}
 .demo{font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--amber);border:1px solid rgba(251,191,36,.45);border-radius:5px;padding:2px 6px;margin-left:6px;vertical-align:2px}
 th.grp{text-align:center;color:var(--teal);border-bottom:1px solid var(--line)}
@@ -298,6 +299,15 @@ body.lock{overflow:hidden}
 .tl:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--teal),var(--blue))}
 .job{position:relative;border-left:1px solid var(--line)}
 .job:before{content:"";position:absolute;left:-26px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--teal)}
+.thumb.art{display:grid;place-items:center;padding:18px}
+.thumb.a1{background:radial-gradient(circle at 20% 20%,rgba(45,212,191,.35),transparent 55%),linear-gradient(135deg,#0b1730,#132a4a)}
+.thumb.a2{background:radial-gradient(circle at 80% 20%,rgba(167,139,250,.35),transparent 55%),linear-gradient(135deg,#0b1730,#1f1a44)}
+.art-in{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;max-width:90%}
+.art-in span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#e6ecf7;font-size:13px;font-weight:600;padding:7px 12px;border-radius:10px}
+.art-in span.w{flex-basis:100%;text-align:center;background:linear-gradient(135deg,#2dd4bf,#60a5fa);color:#06101f;border:none}
+.art-in em{font-style:normal;color:#2dd4bf;font-weight:800}
+.note-card{background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:14px 18px;color:var(--muted);font-size:14px}
+
 @media(max-width:980px){
   .hgrid{grid-template-columns:1fr}.hcard{width:280px}
   .band{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}
@@ -323,10 +333,10 @@ body.lock{overflow:hidden}
 
 <header class="hero" id="top"><div class="wrap hgrid">
   <div>
-    <span class="tag"><i></i>Open to opportunities · Cairo, Egypt</span>
+    <span class="tag"><i></i>Giza, Egypt · Open to remote &amp; relocation</span>
     <h1>Mahmoud Batran</h1>
     <p class="role">Analytics Engineer <span>/</span> Data Engineer</p>
-    <p class="lead">I take raw data from <b>SAP</b> and <b>Dynamics 365</b>, pipe it into the cloud, model it cleanly and serve it in <b>Power BI</b>, <b>Metabase</b> and custom web apps that management uses every day.</p>
+    <p class="lead">I work from source systems to reporting: governed SQL reporting views and SAP sales &amp; inventory layers in <b>Amazon Redshift</b>, <b>BigQuery</b> models, Python incremental loads with validation checks, and dashboards in <b>Metabase</b> and <b>Power BI</b>.</p>
     <div class="btns">
       <a class="btn primary" href="#work">View case studies →</a>
       <a class="btn" href="assets/Mahmoud_Batran_CV.pdf" download>⬇ Download CV</a>
@@ -335,31 +345,36 @@ body.lock{overflow:hidden}
   </div>
   <div class="hcard">
     <div class="photo"><img src="assets/photo.jpg" alt="Mahmoud Batran" onerror="this.parentNode.classList.add('nophoto')"><span class="ini">MB</span></div>
-    <div class="float f1"><b>SAP → GCP</b><span>hourly pipelines</span></div>
-    <div class="float f2"><b>6</b><span>live dashboards</span></div>
-    <div class="float f3"><b>3M+</b><span>rows in a DWH</span></div>
+    <div class="float f1"><b>SAP → Redshift</b><span>governed SQL views</span></div>
+    <div class="float f2"><b>11</b><span>live demo dashboards</span></div>
+    <div class="float f3"><b>17M</b><span>MATDOC rows modeled</span></div>
   </div>
 </div>
 <div class="wrap"><div class="band">
-  <div><b>3M+</b><span>records unified in a data warehouse</span></div>
+  <div><b>3M+</b><span>records in a unified product database</span></div>
   <div><b>−70%</b><span>manual data-prep time</span></div>
   <div><b>18% → 6%</b><span>branch out-of-stock rate</span></div>
-  <div><b>77 → 82.2%</b><span>customer satisfaction</span></div>
+  <div><b>0 diffs</b><span>stock vs. SAP at 4 key dates</span></div>
 </div>
-<div class="stack"><span>Stack</span><i>SAP</i><i>Dynamics 365</i><i>Google Cloud</i><i>Microsoft Fabric</i><i>SQL</i><i>Python</i><i>Power BI</i><i>Metabase</i><i>Power Automate</i><i>JavaScript</i></div>
+<div class="stack"><span>Stack</span><i>SQL</i><i>Python</i><i>Amazon Redshift</i><i>BigQuery</i><i>Fivetran</i><i>Microsoft Fabric</i><i>Metabase</i><i>Power BI</i><i>SAP</i><i>Dynamics 365</i><i>Power Automate</i></div>
 </div></header>
 
 <section id="work"><div class="wrap">
   <div class="shead"><div><div class="eyebrow">Selected work</div><h2>Case studies</h2></div>
-  <p class="sub">Six projects from Tania Water and Alsanidi. Open any card to see the problem, the pipeline and a <b>live interactive dashboard</b>. <span class="warn">All figures are fake.</span></p></div>
-  <div class="filters" id="filters"><button class="on" data-f="all">All</button><button data-f="web">Web app</button><button data-f="mb">Metabase</button><button data-f="pbi">Power BI</button></div>
+  <p class="sub">Eleven projects from Tania, Clara and Alsanidi. Open any card to see the problem, the pipeline and a <b>live interactive dashboard</b>. <span class="warn">All figures are fake (dummy data).</span></p></div>
+  <div class="filters" id="filters"><button class="on" data-f="all">All (11)</button><button data-f="tania">Tania (3)</button><button data-f="clara">Clara (3)</button><button data-f="alsanidi">Alsanidi (5)</button></div>
   <div class="cards" id="cards">
-    <article class="ccard" data-p="pr5" data-f="web"><div class="thumb"><img src="assets/pr5.jpg" alt="Tania Sales Suite dashboard" loading="lazy"><span class="tool">Web app</span></div><div class="cbody"><small>Tania Water · Sales operations</small><h3>Tania Sales Suite</h3><p>Hourly sales vs. yesterday, target and last year across 2 business units, 9 channels and 6 regions, plus fleet KPIs.</p><div class="pipe">SAP <em>→</em> GCP <em>→</em> Web app</div></div></article>
-    <article class="ccard" data-p="pr6" data-f="mb"><div class="thumb"><img src="assets/pr6.jpg" alt="FG Stock Sufficiency dashboard" loading="lazy"><span class="tool">Metabase</span></div><div class="cbody"><small>Tania Water · Supply chain</small><h3>FG Stock Sufficiency</h3><p>Days of cover by region × SKU, urgency ranking, expected stock-out dates and replenishment to 14 days.</p><div class="pipe">SAP <em>→</em> GCP SQL <em>→</em> Metabase</div></div></article>
-    <article class="ccard" data-p="pr1" data-f="pbi"><div class="thumb"><img src="assets/pr1.jpg" alt="Sales Budget vs Actual dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Sales performance</small><h3>Sales Budget vs. Actual</h3><p>Seven pages from executive overview down to product level, covering value and units against the annual budget.</p><div class="pipe">Excel <em>→</em> Power Query <em>→</em> DAX <em>→</em> Python</div></div></article>
-    <article class="ccard" data-p="pr4" data-f="pbi"><div class="thumb"><img src="assets/pr4.jpg" alt="Daily Sales Transactions dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Sales operations</small><h3>Daily Sales Transactions</h3><p>Automated daily view of channels, branches, weekday patterns and year-over-year growth.</p><div class="pipe">D365 OData <em>→</em> Dataflow Gen2 <em>→</em> Power BI</div></div></article>
-    <article class="ccard" data-p="pr2" data-f="pbi"><div class="thumb"><img src="assets/pr2.jpg" alt="Summer Purchase Order dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Purchasing</small><h3>Summer Purchase Order</h3><p>Checks a seasonal order against last season's demand, stock and revenue before it's approved.</p><div class="pipe">D365 F&amp;O + Excel <em>→</em> Composite model</div></div></article>
-    <article class="ccard" data-p="pr3" data-f="pbi"><div class="thumb"><img src="assets/pr3.jpg" alt="Inventory Provision dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Inventory</small><h3>Inventory Provision</h3><p>Sell-through of clearance stock, planned vs. actual discount and items sold below cost.</p><div class="pipe">D365 F&amp;O + Excel <em>→</em> Composite model</div></div></article>
+    <article class="ccard" data-p="pr5" data-f="tania"><div class="thumb"><img src="assets/pr5.jpg" alt="Tania Sales Suite dashboard" loading="lazy"><span class="tool">Web app</span></div><div class="cbody"><small>Tania · Sales operations</small><h3>Tania Sales Suite</h3><p>A governed SAP billing view in Redshift powering sales vs. yesterday, target and last year, plus fleet KPIs.</p><div class="pipe">SAP <em>→</em> Redshift SQL views <em>→</em> Web app</div></div></article>
+    <article class="ccard" data-p="pr6" data-f="tania"><div class="thumb"><img src="assets/pr6.jpg" alt="FG Stock Sufficiency dashboard" loading="lazy"><span class="tool">Metabase</span></div><div class="cbody"><small>Tania · Supply chain</small><h3>SAP Inventory &amp; Stock Sufficiency</h3><p>SAP stock logic rebuilt in SQL over 17M MATDOC rows (0 differences at 4 key dates), feeding Days-of-Supply dashboards.</p><div class="pipe">SAP MATDOC <em>→</em> Redshift <em>→</em> Metabase</div></div></article>
+    <article class="ccard" data-p="pr9" data-f="tania"><div class="thumb"><img src="assets/pr9.jpg" alt="OMS Riyadh dashboard" loading="lazy"><span class="tool">Metabase</span></div><div class="cbody"><small>Tania · Logistics &amp; delivery</small><h3>OMS Riyadh Five-Channel</h3><p>Trips, customer visits, vehicles and order value across five channels for one business day, with a trip attention list.</p><div class="pipe">OMS <em>→</em> SQL KPIs <em>→</em> Metabase</div></div></article>
+    <article class="ccard" data-p="pr7" data-f="clara"><div class="thumb"><img src="assets/pr7.jpg" alt="Clara Business Performance dashboard" loading="lazy"><span class="tool">BigQuery · Metabase</span></div><div class="cbody"><small>Clara · E-commerce revenue</small><h3>Salla Revenue Reconciliation</h3><p>Traced revenue discrepancies from raw payloads to reporting and rebuilt the Salla sales model at order-line grain.</p><div class="pipe">Salla <em>→</em> BigQuery <em>→</em> Metabase model</div></div></article>
+    <article class="ccard" data-p="pr8" data-f="clara"><div class="thumb"><img src="assets/pr8.jpg" alt="Marketing Performance dashboard" loading="lazy"><span class="tool">Metabase</span></div><div class="cbody"><small>Clara · Marketing</small><h3>Cross-Platform Marketing Analytics</h3><p>One standardized model over four ad platforms, in SAR, powering the Marketing Performance dashboard.</p><div class="pipe">4 ad platforms <em>→</em> Metabase models <em>→</em> Dashboard</div></div></article>
+    <article class="ccard" data-p="pr10" data-f="clara"><div class="thumb"><img src="assets/pr10.jpg" alt="Clara Sales vs Budget dashboard" loading="lazy"><span class="tool">BigQuery · Metabase</span></div><div class="cbody"><small>Clara · Sales performance</small><h3>Global Sales vs Budget</h3><p>All markets against the agreed budget, with target to date, gap, month-end forecast and channel freshness.</p><div class="pipe">Warehouse + budget sheet <em>→</em> Metabase</div></div></article>
+    <article class="ccard" data-p="pr1" data-f="alsanidi"><div class="thumb"><img src="assets/pr1.jpg" alt="Sales Budget vs Actual dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Sales performance</small><h3>Sales Budget vs. Actual</h3><p>Seven pages from executive overview down to product level, covering value and units against the annual budget.</p><div class="pipe">Excel <em>→</em> Power Query <em>→</em> DAX <em>→</em> Python</div></div></article>
+    <article class="ccard" data-p="pr4" data-f="alsanidi"><div class="thumb"><img src="assets/pr4.jpg" alt="Daily Sales Transactions dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Sales operations</small><h3>Daily Sales Transactions</h3><p>Automated daily view of channels, branches, weekday patterns and year-over-year growth.</p><div class="pipe">D365 OData <em>→</em> Dataflow Gen2 <em>→</em> Power BI</div></div></article>
+    <article class="ccard" data-p="pr2" data-f="alsanidi"><div class="thumb"><img src="assets/pr2.jpg" alt="Summer Purchase Order dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Purchasing</small><h3>Summer Purchase Order</h3><p>Checks a seasonal order against last season's demand, stock and revenue before it's approved.</p><div class="pipe">D365 F&amp;O + Excel <em>→</em> Composite model</div></div></article>
+    <article class="ccard" data-p="pr3" data-f="alsanidi"><div class="thumb"><img src="assets/pr3.jpg" alt="Inventory Provision dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Inventory</small><h3>Inventory Provision</h3><p>Sell-through of clearance stock, planned vs. actual discount and items sold below cost.</p><div class="pipe">D365 F&amp;O + Excel <em>→</em> Composite model</div></div></article>
+    <article class="ccard" data-p="pr11" data-f="alsanidi"><div class="thumb"><img src="assets/pr11.jpg" alt="Wholesale Team Performance dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Sales team</small><h3>Wholesale Team Performance</h3><p>Calls per rep, call share, sales vs. target and proposed orders, by month.</p><div class="pipe">D365 + Power Apps <em>→</em> DAX <em>→</em> Power BI</div></div></article>
   </div>
 </div></section>
 
@@ -367,18 +382,18 @@ body.lock{overflow:hidden}
 <section id="about"><div class="wrap about">
   <div>
     <div class="eyebrow">About me</div>
-    <h2>Engineering data that starts with the business question.</h2>
-    <p>I'm a Computer Science graduate (Kafr Elsheikh University) working as an Analytics Engineer / Data Engineer for retail and FMCG companies in Saudi Arabia. I own the whole chain: ingesting data from <b>SAP</b> and <b>Dynamics 365</b>, building data warehouses and cloud pipelines, and delivering dashboards that top management uses every day.</p>
-    <p>Beyond BI, I use <b>Python</b> for demand forecasting, web scraping and Arabic/English NLP. My focus is practical questions: <i>Are we on target today? Which branch will run out of stock, and when? What should we buy next season?</i></p>
-    <span class="disclaimer">ⓘ The dashboards below were built for <b>Tania Water</b> and <b>Alsanidi</b>. They recreate the original reports, but <b>every number is fake</b>. No real company data is shown.</span>
+    <h2>From source systems to trusted reporting.</h2>
+    <p>I'm an analytics and data engineer with a Computer Science degree from Kafr Elsheikh University. I build SQL reporting views, SAP sales and inventory layers in <b>Amazon Redshift</b>, Python incremental loads from MariaDB with blocking validation checks, and reconciliations between OMS, e-commerce and SAP data.</p>
+    <p>I report in <b>Metabase</b> and <b>Power BI</b>, and bring a retail background in Dynamics 365, Microsoft Fabric, Power Automate and statistics.</p>
+    <span class="disclaimer">ⓘ The dashboards below recreate work built for <b>Tania</b>, <b>Clara</b> and <b>Alsanidi</b>. Layouts and logic match the originals, but <b>every number is fake</b>. No real company data is shown.</span>
   </div>
   <div class="skills" id="skills">
-    <div class="skill"><h4>Data Engineering</h4><div class="chips"><span>SQL Server</span><span>Data warehousing</span><span>ETL pipelines</span><span>Google Cloud (GCP)</span><span>Microsoft Fabric</span><span>Dataflow Gen2</span><span>Incremental refresh</span></div></div>
-    <div class="skill"><h4>BI &amp; Visualization</h4><div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Data modeling</span><span>Metabase</span><span>Web dashboards</span><span>Excel</span></div></div>
-    <div class="skill"><h4>Python &amp; Data Science</h4><div class="chips"><span>Pandas</span><span>NumPy</span><span>Matplotlib / Seaborn</span><span>Random Forest</span><span>Time-series forecasting</span><span>BERT · CAMeL Tools</span><span>Hypothesis testing</span></div></div>
-    <div class="skill"><h4>Automation &amp; Integration</h4><div class="chips"><span>Power Automate</span><span>Power Apps</span><span>Playwright</span><span>BeautifulSoup</span><span>Requests</span><span>Git / GitHub</span></div></div>
-    <div class="skill"><h4>Source Systems</h4><div class="chips"><span>SAP</span><span>Dynamics 365 F&amp;O</span><span>OData</span><span>SQL exports</span></div></div>
-    <div class="skill"><h4>Business Domains</h4><div class="chips"><span>Retail &amp; wholesale</span><span>E-commerce</span><span>FMCG / water</span><span>Purchasing</span><span>Inventory</span><span>KPI &amp; ROI</span></div></div>
+    <div class="skill"><h4>Programming &amp; Querying</h4><div class="chips"><span>SQL</span><span>Python</span><span>pandas</span><span>scikit-learn</span><span>PyMySQL</span><span>psycopg2</span></div></div>
+    <div class="skill"><h4>Warehouses &amp; Lakes</h4><div class="chips"><span>Amazon Redshift</span><span>BigQuery</span><span>MariaDB</span><span>SQL Server</span><span>Fabric Lakehouse (OneLake)</span></div></div>
+    <div class="skill"><h4>Integration &amp; ETL</h4><div class="chips"><span>ETL / ELT</span><span>Incremental loads</span><span>Fivetran</span><span>Dataflows Gen2</span><span>JSON</span><span>API troubleshooting</span></div></div>
+    <div class="skill"><h4>Modeling &amp; Data Quality</h4><div class="chips"><span>Dimensional modeling</span><span>Fact &amp; dimension tables</span><span>Reporting layers</span><span>Validation checks</span><span>Reconciliation</span><span>Deduplication</span></div></div>
+    <div class="skill"><h4>BI &amp; Power Platform</h4><div class="chips"><span>Metabase</span><span>Power BI</span><span>Power BI Service</span><span>DAX</span><span>Power Query</span><span>Excel</span><span>Power Automate</span><span>Power Apps</span><span>Microsoft Forms</span><span>SharePoint Lists</span></div></div>
+    <div class="skill"><h4>Sources, Stats &amp; Tools</h4><div class="chips"><span>SAP</span><span>OMS</span><span>Salla</span><span>Dynamics 365</span><span>Amazon Selling Partner</span><span>Shopify</span><span>TikTok Shop</span><span>Regression</span><span>Forecasting</span><span>Hypothesis testing</span><span>Market basket</span><span>Playwright</span><span>BeautifulSoup</span><span>Git / GitHub</span><span>DBeaver</span><span>Task Scheduler</span></div></div>
   </div>
 </div></section>
 
@@ -387,22 +402,35 @@ body.lock{overflow:hidden}
   <h2>Where I've worked</h2>
   <div class="tl">
     <div class="job">
-      <div class="jh"><div><h4>Analytics Engineer / Data Engineer</h4><span>Tania Water · Saudi Arabia (FMCG, bottled water)</span></div><em>Current</em></div>
+      <div class="jh"><div><h4>Analytics Engineer / Data Engineer</h4><span>Tania · Full-time · Saudi Arabia</span></div><em>June 2026 – Present</em></div>
       <ul>
-        <li>Built SAP → Google Cloud pipelines that ingest, store, clean and transform sales and stock data on an automated schedule.</li>
-        <li>Delivered the <b>Tania Sales Suite</b>, a live web dashboard tracking hourly sales vs. yesterday, target and last year across business units, channels, regions and fleet KPIs.</li>
-        <li>Built the <b>FG Stock Sufficiency</b> dashboard in Metabase: days of cover by region × SKU, urgency ranking, expected stock-out dates and replenishment suggestions.</li>
+        <li>Built and validated SQL reporting views over SAP billing, customer and product data in <b>Amazon Redshift</b>, preserving billing-item grain and applying defined rules for returns, credit documents, cancellations and SAP client scope. Built the sales dashboard on top of this governed view.</li>
+        <li>Built the SAP inventory pipeline in Metabase (MATDOC → CDS-equivalent SQL → Metabase model → report): parameterised key-date SQL over <b>17M replicated MATDOC rows</b> that reproduces SAP's stock CDS view chain, regression-tested with <b>0 differences at 4 key dates</b>.</li>
+        <li>Delivered Days-of-Supply stock sufficiency dashboards in Metabase by region and SKU, combining key-date stock with SAP billing demand (<b>14 of 18 SKUs within 5%</b> of the Operations workbook).</li>
+        <li>Prepared OMS datasets for the Fero integration (orders, order lines, trips, stops, customers, vehicles, products, sales movements) with explicit source-to-output mappings, and fixed duplicate delivery attempts, inconsistent vehicle IDs, reused stop sequences and delivery-date logic.</li>
+        <li>Developed SQL and Python refresh processes using staging validation and <b>atomic publication</b>, so incomplete refreshes never replace reporting tables.</li>
+        <li>Built and refined OMS reporting in Metabase, including an order-item master view and Riyadh operations analysis, correcting KPI definitions, join duplication, date-filter logic and quantity-unit handling.</li>
       </ul>
     </div>
     <div class="job">
-      <div class="jh"><div><h4>Data Analyst</h4><span>Al-Sanidi for Camping · Saudi Arabia (retail, wholesale &amp; e-commerce)</span></div><em>05/2025 – Present</em></div>
+      <div class="jh"><div><h4>Analytics Engineer / Data Engineer</h4><span>Clara (sister company of Tania, same group) · Full-time · Saudi Arabia &amp; UAE</span></div><em>June 2026 – Present</em></div>
       <ul>
-        <li>Engineered a unified data warehouse combining sales (2023–2025), purchases (since 2020) and inventory across 10+ branches and 3 channels: <b>3M+ records</b>, cutting manual data prep by <b>70%</b>.</li>
-        <li>Integrated Dynamics 365, Excel, SQL exports and marketing systems, and built one product master dataset (item, configuration, size, colour, style, category, barcode, warehouse, branch).</li>
-        <li>Developed and automated Power BI dashboards (DAX, Power Query, data modeling) for retail, wholesale and e-commerce, used by top management.</li>
-        <li>Built Python demand forecasting (Random Forest, time series) that cut branch out-of-stock rates from <b>18% to 6%</b>.</li>
-        <li>Automated daily KPI reporting with Power Automate, delivered every morning at 8:00 AM.</li>
-        <li>Built competitor web-scraping pipelines (Playwright, BeautifulSoup) and Arabic/English sentiment analysis on 2,000+ reviews. Satisfaction rose from <b>77% to 82.2%</b>.</li>
+        <li>Traced Salla revenue discrepancies in <b>BigQuery</b> from Bronze raw JSON payloads to Silver tables, found an obsolete amount field used in reporting, and reconciled model results against source orders.</li>
+        <li>Built a merchant-scoped Salla sales model at order-line grain in Metabase: joining items to order headers, deduplicating lines, allocating order amounts and applying sales and cancellation rules in SAR.</li>
+        <li>Built a marketing analytics layer over Facebook, Google, Snapchat and TikTok Ads, standardizing campaign metrics and currency (SAR) into one cross-platform model behind the Marketing Performance dashboard.</li>
+        <li>Profiled Fivetran-synced Amazon Selling Partner (UAE), Shopify UK and TikTok Shop data in BigQuery (<b>165 tables</b>) to document grains, keys and mappings, and proposed the production warehouse table set and model.</li>
+        <li>Configured Fivetran table selections and historical syncs (including TikTok Shop), and investigated Odoo ingestion failures caused by source-side API capacity limits.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="jh"><div><h4>Data Analyst</h4><span>Al-Sanidi for Camping &amp; Outdoor · Full-time · Saudi Arabia</span></div><em>May 2025 – June 2026</em></div>
+      <ul>
+        <li>Integrated sales, purchasing and inventory data from Dynamics 365, SQL and Excel into a unified product database with branch, category, product-hierarchy and supplier attributes: <b>3M+ records</b> across 10+ branches and 3 sales channels, cutting manual data preparation by <b>70%</b>.</li>
+        <li>Built Microsoft Fabric Dataflows Gen2 (Power Query) to load Dynamics 365, SQL and Excel data into a Fabric Lakehouse on OneLake as the source for Power BI semantic models.</li>
+        <li>Built Power BI reports for executive, retail, wholesale and e-commerce channels with DAX and data models, published through Power BI Service with scheduled refresh.</li>
+        <li>Automated data collection and reporting with Power Automate (refresh-and-email flows, file collection from email, SharePoint and OneDrive, approvals, low-stock alerts), plus Power Apps, Forms and SharePoint Lists for branch inputs.</li>
+        <li>Built Python scrapers (Playwright, BeautifulSoup) and mapped competitor data with pandas to the item hierarchy for price benchmarking across <b>10K+ products</b>.</li>
+        <li>Built branch-level monthly demand forecasting in Python (Random Forest, time series) to guide stock allocation, reducing out-of-stock rates from <b>18% to 6%</b>.</li>
       </ul>
     </div>
   </div>
@@ -413,24 +441,24 @@ body.lock{overflow:hidden}
 
 <section id="more"><div class="wrap">
   <div class="eyebrow">Beyond dashboards</div>
-  <h2>Data science &amp; automation projects</h2>
-  <p class="sub">Python, machine learning and automation work delivered at Al-Sanidi.</p>
+  <h2>Analytics, automation &amp; data science</h2>
+  <p class="sub">Work delivered at Al-Sanidi for Camping &amp; Outdoor.</p>
   <div class="mp">
-    <div class="mpc"><span class="ic">🏗️</span><h4>Enterprise Data Warehouse</h4><p>Sales (2023–2025), purchases (since 2020) and inventory from Dynamics 365, Excel and SQL in one warehouse. It cut data preparation time by 70% and reporting lag by 90%, which enabled accurate monthly executive reviews.</p><div class="chips"><span>SQL Server</span><span>ETL</span><span>D365</span><span>Data modeling</span></div></div>
-    <div class="mpc"><span class="ic">📈</span><h4>Demand Forecasting Automation</h4><p>Monthly demand forecasts per product and branch using Random Forest and time-series models. They feed stock allocation and supply planning and reduced stock-outs across branches.</p><div class="chips"><span>Python</span><span>scikit-learn</span><span>Time series</span></div></div>
-    <div class="mpc"><span class="ic">💬</span><h4>Customer Sentiment Analysis</h4><p>Arabic + English pipeline on 2K+ Google reviews. It classifies satisfaction and routes issues to the responsible department, lifting satisfaction from 77% to 82.2%.</p><div class="chips"><span>BERT</span><span>CAMeL Tools</span><span>NLP</span></div></div>
-    <div class="mpc"><span class="ic">🕸️</span><h4>Competitor Market Intelligence</h4><p>Automated scraping of 10K+ competitor products (price, discount, description, images) to support pricing strategy and strengthen supplier negotiations.</p><div class="chips"><span>Playwright</span><span>BeautifulSoup</span><span>Requests</span></div></div>
-    <div class="mpc"><span class="ic">🏷️</span><h4>Promotion &amp; Discount Analytics</h4><p>Linked discount levels to sales uplift and ROI by campaign, improving promotional decision accuracy by 15%.</p><div class="chips"><span>Power BI</span><span>Python</span><span>ROI analysis</span></div></div>
-    <div class="mpc"><span class="ic">📦</span><h4>Slow-Moving Inventory &amp; Suppliers</h4><p>Flagged slow-moving SKUs, overstock ratios and supplier delays, which helped reduce stagnant inventory by 12% and made supplier evaluation more transparent.</p><div class="chips"><span>Power BI</span><span>DAX</span><span>Supplier KPIs</span></div></div>
+    <div class="mpc"><span class="ic">🗃️</span><h4>Unified Product Database</h4><p>Sales, purchasing and inventory from Dynamics 365, SQL and Excel in one database with branch, category, hierarchy and supplier attributes: 3M+ records, −70% manual prep.</p><div class="chips"><span>SQL Server</span><span>D365</span><span>Data modeling</span></div></div>
+    <div class="mpc"><span class="ic">🏞️</span><h4>Fabric Lakehouse Pipelines</h4><p>Dataflows Gen2 loading D365, SQL and Excel into a Lakehouse on OneLake, feeding Power BI semantic models with scheduled refresh.</p><div class="chips"><span>Microsoft Fabric</span><span>Dataflows Gen2</span><span>OneLake</span></div></div>
+    <div class="mpc"><span class="ic">📈</span><h4>Demand Forecasting</h4><p>Branch-level monthly demand models (Random Forest, time series) guiding stock allocation, which cut out-of-stock rates from 18% to 6%.</p><div class="chips"><span>Python</span><span>scikit-learn</span><span>Time series</span></div></div>
+    <div class="mpc"><span class="ic">🕸️</span><h4>Competitor Price Benchmarking</h4><p>Playwright and BeautifulSoup scrapers collecting competitor products, prices and descriptions, cleaned and mapped with pandas to the item hierarchy across 10K+ products.</p><div class="chips"><span>Playwright</span><span>BeautifulSoup</span><span>pandas</span></div></div>
+    <div class="mpc"><span class="ic">📊</span><h4>Statistical Analysis</h4><p>Descriptive and trend analysis, correlation and regression on discount and demand drivers, outlier detection and market basket analysis.</p><div class="chips"><span>Python</span><span>Power BI</span><span>Regression</span></div></div>
+    <div class="mpc"><span class="ic">⚙️</span><h4>Power Platform Automation</h4><p>Scheduled refresh-and-email reports, file intake from email, SharePoint and OneDrive, approval flows, low-stock alerts, and Power Apps and Forms for branch inputs.</p><div class="chips"><span>Power Automate</span><span>Power Apps</span><span>SharePoint Lists</span></div></div>
   </div>
 </div></section>
 
 <section id="education" style="background:var(--bg2)"><div class="wrap">
   <div class="edu">
     <div><div class="eyebrow">Education</div><h2>Bachelor of Computer Science</h2><p class="sub">Kafr Elsheikh University · 2019 – 2023</p>
-      <div class="eyebrow" style="margin-top:26px">Languages</div><div class="chips" style="margin-top:8px"><span>Arabic · Native</span><span>English · Intermediate</span></div></div>
-    <div><div class="eyebrow">Certificates</div>
-      <ul class="certs"><li><b>ITI Summer Training: Python / Django</b><span>2022</span></li><li><b>Database Fundamentals</b><span>Mahara Tech · 2022</span></li><li><b>Intro to Data Science &amp; ML</b><span>Edraak · 2021</span></li><li><b>Intro to AI</b><span>Edraak · 2021</span></li><li><b>Intro to Microsoft Excel</b><span>Coursera · 2021</span></li></ul></div>
+      <div class="eyebrow" style="margin-top:26px">Languages</div><div class="chips" style="margin-top:8px"><span>Arabic · Native</span><span>English · Professional working proficiency</span></div></div>
+    <div><div class="eyebrow">Training</div>
+      <ul class="certs"><li><b>ITI Summer Training: Web Development (Python / Django)</b><span>Information Technology Institute · 2022</span></li><li><b>Database Fundamentals</b><span>Mahara Tech · 2022</span></li><li><b>Introduction to Data Science &amp; Machine Learning</b><span>Edraak · 2021</span></li></ul></div>
   </div>
 </div></section>
 
@@ -438,7 +466,7 @@ body.lock{overflow:hidden}
   <div class="contact">
     <div class="eyebrow">Contact</div>
     <h2>Let's build your next data pipeline.</h2>
-    <p class="sub" style="margin:0 auto">Open to Analytics Engineer / Data Engineer roles, freelance data projects and consulting · based in Cairo, Egypt.</p>
+    <p class="sub" style="margin:0 auto">Open to Analytics Engineer / Data Engineer roles · based in Giza, Egypt · open to remote work and relocation.</p>
     <div class="btns">
       <a class="btn primary" href="mailto:Mbatran2030@gmail.com">✉ Mbatran2030@gmail.com</a>
       <a class="btn" href="https://www.linkedin.com/in/mahmoud-batran/" target="_blank">LinkedIn</a>
@@ -454,27 +482,27 @@ body.lock{overflow:hidden}
 <!-- ============ PROJECT 5 : TANIA SALES SUITE ============ -->
   <div class="proj" id="pr5">
     <div class="phead">
-      <div><span class="num">SALES OPERATIONS · CLIENT: TANIA WATER</span><h3>Tania Sales Suite: Live Sales Web App</h3>
-      <p>A custom-built web dashboard (not Power BI) used daily by sales leadership. It shows hourly sales vs. yesterday, target and last year across Carton and Gallon business units, 13 channels and 6 regions, plus fleet KPIs like truck average and drop size.</p>
+      <div><span class="num">SALES OPERATIONS · TANIA</span><h3>Tania Sales Suite: Governed Sales Reporting</h3>
+      <p>A sales web dashboard used daily by sales leadership, built on a governed SQL reporting view over SAP billing data in Amazon Redshift. It shows sales vs. yesterday, target and last year across Carton and Gallon business units, channels and regions, plus fleet KPIs like truck average and drop size.</p>
       <div class="pstory mt">
-        <div><b>Problem</b>Sales results arrived as end-of-day SAP extracts, with no view of fleet productivity or target pace during the day.</div>
-        <div class="s"><b>Solution</b>Automated SAP billing ingestion into the cloud, a cleaned and de-duplicated sales model, and a fast web app with 4 views: Dashboard, Analytics, Explorer and Trends.</div>
-        <div><b>Impact</b>Leadership tracks today's sales by the hour and sees which channel or region is falling behind target before the day ends.</div>
+        <div><b>Problem</b>Sales figures had to be trusted across teams, but SAP billing data includes returns, credit documents, cancellations and multiple SAP clients that are easy to double-count.</div>
+        <div class="s"><b>Solution</b>Validated SQL reporting views over SAP billing, customer and product data in Redshift that preserve billing-item grain and apply defined rules for returns, credit documents, cancellations and client scope, with the sales dashboard on top.</div>
+        <div><b>Impact</b>One governed definition of sales that the whole dashboard (and any future report) reads from.</div>
       </div></div>
       <div class="how"><h5>How it's built</h5>
         <ol class="flow">
-          <li><b>SAP billing data</b><span>Billing documents, materials and sales offices extracted from SAP</span></li>
-          <li><b>Ingestion &amp; storage in GCP</b><span>Raw extracts landed and stored in Google Cloud on an hourly schedule</span></li>
-          <li><b>Transform &amp; clean in GCP</b><span>De-duplication, per-material case conversion, region mapping, working-day target proration (Fridays off)</span></li>
-          <li><b>Business logic</b><span>Truck avg (shared vs. unique truck-days), drop size = volume ÷ unique bills, net value after discount</span></li>
-          <li><b>Web app</b><span>HTML/JavaScript front end with SSO login, hourly refresh and 4 analysis views</span></li>
+          <li><b>SAP billing, customer &amp; product data</b><span>Replicated into Amazon Redshift</span></li>
+          <li><b>Governed SQL reporting view</b><span>Billing-item grain, rules for returns, credit documents, cancellations and SAP client scope</span></li>
+          <li><b>Validation</b><span>Results checked against source documents before release</span></li>
+          <li><b>Business metrics</b><span>Net value after discount, volume in cases, truck average, drop size, target pace</span></li>
+          <li><b>Sales dashboard</b><span>Dashboard, analytics and trend views on top of the governed view</span></li>
         </ol>
-        <div class="chips"><span>SAP</span><span>Google Cloud (GCP)</span><span>SQL</span><span>Python ETL</span><span>JavaScript</span><span>SSO</span></div>
+        <div class="chips"><span>SAP</span><span>Amazon Redshift</span><span>SQL</span><span>Data validation</span><span>Reporting layer</span></div>
       </div>
     </div>
     <div class="dash" id="d5">
       <div class="dtop">
-        <div class="dtitle"><span class="cmark tw">TW</span><div><h4>Tania Sales Suite <span class="demo">DEMO DATA</span></h4><small>Tania Water · Mon 23 Nov 2026 · in progress, updates hourly · all figures are fake</small></div></div>
+        <div class="dtitle"><span class="cmark tw">TW</span><div><h4>Tania Sales Suite <span class="demo">DEMO DATA</span></h4><small>Tania · demo day · all figures are fake</small></div></div>
         <div class="slicers">
           <label>Period<select id="d5Per"><option value="today">Today</option><option value="mtd" selected>MTD</option><option value="ytd">YTD</option></select></label>
           <label>Business unit<select id="d5BU"><option value="all">All</option><option value="0">Carton</option><option value="1">Gallon</option></select></label>
@@ -510,34 +538,34 @@ body.lock{overflow:hidden}
           <div class="card"><h5>Channel portfolio · MTD <small>x = share of sales · y = growth vs. LY · size = value</small></h5><div class="ch"><canvas id="d5bub"></canvas></div></div>
         </div>
       </div>
-      <div class="dfoot"><span>⚠ Demo data: all numbers are fake</span><span>Original: custom web app · recreated here</span></div>
+      <div class="dfoot"><span>⚠ Demo data: all numbers are fake</span><span>Original: sales web dashboard · recreated here</span></div>
     </div>
   </div>
 
   <!-- ============ PROJECT 6 : FG STOCK SUFFICIENCY ============ -->
   <div class="proj" id="pr6">
     <div class="phead">
-      <div><span class="num">SUPPLY CHAIN · CLIENT: TANIA WATER</span><h3>Finished-Goods Stock Sufficiency (Days of Cover)</h3>
-      <p>A Metabase dashboard that answers one question every morning: <i>which branch will run out of which SKU, and when?</i> It combines opening stock with average daily sales to compute days of cover (DOS), then ranks every region × SKU by urgency with a suggested replenishment.</p>
+      <div><span class="num">SUPPLY CHAIN · TANIA</span><h3>SAP Inventory Pipeline &amp; Stock Sufficiency</h3>
+      <p>Answers one question every morning: <i>which region will run out of which SKU, and when?</i> It rebuilds SAP's stock logic in SQL over replicated MATDOC data, then combines key-date stock with SAP billing demand to compute days of supply by region × SKU.</p>
       <div class="pstory mt">
-        <div><b>Problem</b>Stock and sales sat in different SAP reports, so stock-outs were discovered at the branch instead of prevented.</div>
-        <div class="s"><b>Solution</b>One model of opening stock (unrestricted + in transit + QC) and a 14-trading-day sales average. DOS is colour-coded and comes with an expected stock-out date and replenishment to 14 days.</div>
-        <div><b>Impact</b>Supply planners get a ranked action list by region and SKU instead of reconciling spreadsheets.</div>
+        <div><b>Problem</b>Stock lived in SAP's own CDS views and demand in billing data, so stock sufficiency was tracked in a manual Operations workbook.</div>
+        <div class="s"><b>Solution</b>Parameterised key-date SQL over 17M replicated MATDOC rows in Redshift that reproduces SAP's stock CDS view chain, a Metabase model on top, and Days-of-Supply dashboards by region and SKU.</div>
+        <div><b>Impact</b>Regression-tested with <b>0 differences at 4 key dates</b> against SAP, and <b>14 of 18 SKUs within 5%</b> of the Operations workbook.</div>
       </div></div>
       <div class="how"><h5>How it's built</h5>
         <ol class="flow">
-          <li><b>SAP stock &amp; billing</b><span>Stock by plant and storage location (unrestricted, in transit, QC) plus net sales</span></li>
-          <li><b>Ingestion &amp; storage in GCP</b><span>Daily extracts landed and stored in Google Cloud</span></li>
-          <li><b>Transform in GCP (SQL)</b><span>Plant → region mapping, selling-unit conversion, 14-trading-day average excluding Fridays, Eids and outlier days, returns netted off</span></li>
-          <li><b>DOS logic</b><span>DOS = (Stock − ADS) ÷ ADS · urgency bands · stock-out date · replenishment = ADS × 14 − stock</span></li>
-          <li><b>Metabase dashboard</b><span>3 tabs with linked filters (as-at date, region, brand, SKU, urgency, days of cover)</span></li>
+          <li><b>SAP MATDOC</b><span>17M material-document rows replicated into Amazon Redshift</span></li>
+          <li><b>CDS-equivalent SQL</b><span>Parameterised key-date SQL reproducing SAP's stock CDS view chain</span></li>
+          <li><b>Regression tests</b><span>0 differences vs. SAP at 4 key dates</span></li>
+          <li><b>Metabase model</b><span>Key-date stock + SAP billing demand by region and SKU</span></li>
+          <li><b>Days-of-Supply dashboards</b><span>Colour-banded cover, urgency, stock-out date and replenishment</span></li>
         </ol>
-        <div class="chips"><span>SAP</span><span>Google Cloud (GCP)</span><span>SQL</span><span>Metabase</span><span>Inventory analytics</span></div>
+        <div class="chips"><span>SAP MATDOC</span><span>Amazon Redshift</span><span>SQL</span><span>Metabase</span><span>Regression testing</span></div>
       </div>
     </div>
     <div class="dash" id="d6">
       <div class="dtop">
-        <div class="dtitle"><span class="cmark tw">TW</span><div><h4>FG Stock by Branch and SKU <span class="demo">DEMO DATA</span></h4><small>Tania Water · stock as at today · all figures are fake</small></div></div>
+        <div class="dtitle"><span class="cmark tw">TW</span><div><h4>FG Stock by Branch and SKU <span class="demo">DEMO DATA</span></h4><small>Tania · stock as at key date · all figures are fake</small></div></div>
         <div class="slicers">
           <label>Region<select id="d6Reg"></select></label>
           <label>Category<select id="d6Cat"></select></label>
@@ -847,9 +875,267 @@ body.lock{overflow:hidden}
     </div>
   </div>
 
+
+  <!-- ============ PROJECT 7 : CLARA SALLA ============ -->
+  <div class="proj" id="pr7">
+    <div class="phead">
+      <div><span class="num">E-COMMERCE REVENUE · CLARA</span><h3>Salla Revenue Reconciliation &amp; Sales Model</h3>
+      <p>Revenue reported for the Salla store didn't match source orders. I traced the gap through the BigQuery medallion layers and rebuilt a clean, merchant-scoped sales model, which powers the Business Performance dashboard below.</p>
+      <div class="pstory mt">
+        <div><b>Problem</b>Reported Salla revenue disagreed with the orders in the source system.</div>
+        <div class="s"><b>Solution</b>Traced the discrepancy from Bronze raw JSON payloads to Silver transformed tables, found an obsolete amount field still used in reporting, and built a merchant-scoped sales model at order-line grain: items joined to headers, lines deduplicated, order amounts allocated, and sales and cancellation rules applied in SAR.</div>
+        <div><b>Impact</b>Model results reconciled against source orders, so revenue reporting is built on the correct amount field.</div>
+      </div></div>
+      <div class="how"><h5>How it's built</h5>
+        <ol class="flow">
+          <li><b>Salla raw JSON (Bronze)</b><span>Order payloads landed in BigQuery</span></li>
+          <li><b>Silver tables</b><span>Transformed orders and items. The obsolete amount field was identified here</span></li>
+          <li><b>Order-line model</b><span>Items ↔ headers, deduplication, amount allocation</span></li>
+          <li><b>Business rules</b><span>Sales and cancellation rules in SAR, merchant scope</span></li>
+          <li><b>Reconciliation</b><span>Model results checked against source orders</span></li>
+        </ol>
+        <div class="chips"><span>BigQuery</span><span>JSON</span><span>SQL</span><span>Metabase models</span><span>Reconciliation</span></div>
+      </div>
+    </div>
+    
+    <div class="dash" id="d7">
+      <div class="dtop">
+        <div class="dtitle"><span class="cmark cl">CL</span><div><h4>Clara Business Performance <span class="demo">DEMO DATA</span></h4><small>Clara · Salla store · corrected Silver data · all figures are fake</small></div></div>
+        <div class="slicers"><label>Period<select id="d7Per"><option value="13">Last 13 weeks</option><option value="26" selected>Last 26 weeks</option><option value="52">Last 52 weeks</option></select></label></div>
+      </div>
+      <div class="tabs" data-dash="d7"><button class="on" data-p="d7p1">Executive Overview</button><button data-p="d7p2">Products &amp; Product Risk</button></div>
+      <div class="page on" id="d7p1">
+        <div class="kpis" id="d7k"></div>
+        <div class="grid g21">
+          <div class="card"><h5>Revenue &amp; orders by week <small>bars = net revenue · line = orders</small></h5><div class="ch"><canvas id="d7wk"></canvas></div></div>
+          <div class="card"><h5>Average order value trend</h5><div class="ch"><canvas id="d7aov"></canvas></div></div>
+        </div>
+        <div class="card mt"><h5>Country performance</h5><div class="tbl" id="d7ct"></div></div>
+      </div>
+      <div class="page" id="d7p2">
+        <div class="grid g2">
+          <div class="card"><h5>Top 10 products <small>net revenue</small></h5><div class="tbl" id="d7top"></div></div>
+          <div class="card"><h5>Product risk: bottom 10 <small>low revenue, high discount</small></h5><div class="tbl" id="d7bot"></div></div>
+        </div>
+        <div class="card mt"><h5>Revenue by category</h5><div class="ch"><canvas id="d7cat"></canvas></div></div>
+      </div>
+      <div class="dfoot"><span>⚠ Demo data: all numbers are fake</span><span>Original built in Metabase · recreated for web</span></div>
+    </div>
+
+  </div>
+
+  <!-- ============ PROJECT 8 : CLARA MARKETING ============ -->
+  <div class="proj" id="pr8">
+    <div class="phead">
+      <div><span class="num">MARKETING ANALYTICS · CLARA</span><h3>Cross-Platform Marketing Analytics Layer</h3>
+      <p>Four ad platforms report campaigns with different metric names, structures and currencies. I built one standardized marketing layer in Metabase that powers the Marketing Performance dashboard.</p>
+      <div class="pstory mt">
+        <div><b>Problem</b>Facebook, Google, Snapchat and TikTok Ads data couldn't be compared side by side.</div>
+        <div class="s"><b>Solution</b>A Metabase model per platform standardizes campaign metrics and converts currency to SAR, then a unified cross-platform model combines them.</div>
+        <div><b>Impact</b>The Marketing Performance dashboard compares spend and results across all four platforms in one view.</div>
+      </div></div>
+      <div class="how"><h5>How it's built</h5>
+        <ol class="flow">
+          <li><b>Ad platform data</b><span>Facebook, Google, Snapchat and TikTok Ads</span></li>
+          <li><b>Per-platform models</b><span>Metabase models standardizing each platform's campaign metrics</span></li>
+          <li><b>Currency standardization</b><span>All spend and results in SAR</span></li>
+          <li><b>Unified model</b><span>One cross-platform marketing model</span></li>
+          <li><b>Marketing Performance dashboard</b><span>Built on the unified model</span></li>
+        </ol>
+        <div class="chips"><span>Metabase models</span><span>SQL</span><span>Facebook Ads</span><span>Google Ads</span><span>Snapchat Ads</span><span>TikTok Ads</span></div>
+      </div>
+    </div>
+    
+    <div class="dash" id="d8">
+      <div class="dtop">
+        <div class="dtitle"><span class="cmark cl">CL</span><div><h4>Marketing Performance: All Channels <span class="demo">DEMO DATA</span></h4><small>Clara · Meta, Google, Snapchat, TikTok · SAR · all figures are fake</small></div></div>
+        <div class="slicers"><label>Range<select id="d8Rng"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="60">Last 60 days</option></select></label></div>
+      </div>
+      <div class="tabs" data-dash="d8"><button class="on" data-p="d8p1">Daily Stand-up</button><button data-p="d8p2">Overview</button></div>
+      <div class="page on" id="d8p1">
+        <div class="kpis" id="d8k1"></div>
+        <div class="card"><h5>By channel: yesterday vs previous day</h5><div class="tbl" id="d8t1"></div></div>
+        <div class="card mt"><h5>By channel: yesterday vs same day last week</h5><div class="tbl" id="d8t2"></div></div>
+      </div>
+      <div class="page" id="d8p2">
+        <div class="kpis" id="d8k2"></div>
+        <div class="grid g21">
+          <div class="card"><h5>Spend by day by channel</h5><div class="ch"><canvas id="d8sp"></canvas></div></div>
+          <div class="card"><h5>Spend share by channel</h5><div class="ch"><canvas id="d8pie"></canvas></div></div>
+        </div>
+        <div class="grid g2 mt">
+          <div class="card"><h5>ROAS by channel</h5><div class="ch"><canvas id="d8roas"></canvas></div></div>
+          <div class="card"><h5>CTR by channel</h5><div class="ch"><canvas id="d8ctr"></canvas></div></div>
+        </div>
+        <div class="card mt"><h5>Channel summary</h5><div class="tbl" id="d8sum"></div></div>
+      </div>
+      <div class="dfoot"><span>⚠ Demo data: all numbers are fake</span><span>Original built in Metabase · recreated for web</span></div>
+    </div>
+
+  </div>
+
+  <!-- ============ PROJECT 9 : TANIA OMS ============ -->
+  <div class="proj" id="pr9">
+    <div class="phead">
+      <div><span class="num">LOGISTICS &amp; DELIVERY · TANIA</span><h3>OMS Riyadh Five-Channel Order &amp; Delivery</h3>
+      <p>An operations dashboard over the order management system (OMS) for the Riyadh main store. For one closed business day it shows trips, customer visits, vehicles, cartons loaded and order value across five sales channels, plus a list of trips that need attention.</p>
+      <div class="pstory mt">
+        <div><b>Problem</b>Operational data in the OMS had duplicate delivery attempts, inconsistent vehicle identifiers, reused stop sequences and unclear delivery-date logic, so trip and visit KPIs disagreed.</div>
+        <div class="s"><b>Solution</b>SQL over the raw OMS tables with corrected KPI definitions, join de-duplication, date-filter logic and quantity-unit handling, then a four-tab Metabase dashboard (executive overview, channels, route &amp; vehicles, attention list).</div>
+        <div><b>Impact</b>Operations can see on one screen which trips, vehicles and channels are behind plan for the day.</div>
+      </div></div>
+      <div class="how"><h5>How it's built</h5>
+        <ol class="flow">
+          <li><b>OMS raw tables</b><span>Orders, deliveries, trips, stops, vehicles, customers</span></li>
+          <li><b>Data-quality fixes</b><span>Duplicate delivery attempts, vehicle IDs, stop sequences, delivery dates</span></li>
+          <li><b>KPI SQL</b><span>Relevant / active / completed trips, planned vs. completed visits, cartons, order value</span></li>
+          <li><b>Metabase questions</b><span>Business-date parameter, channel scope</span></li>
+          <li><b>4-tab dashboard</b><span>Overview, five channels, route &amp; vehicles, trip attention list</span></li>
+        </ol>
+        <div class="chips"><span>OMS</span><span>SQL</span><span>Metabase</span><span>Data quality</span><span>Logistics KPIs</span></div>
+      </div>
+    </div>
+
+    <div class="dash" id="d9">
+      <div class="dtop">
+        <div class="dtitle"><span class="cmark tw">TW</span><div><h4>OMS Riyadh Five-Channel Order &amp; Delivery <span class="demo">DEMO DATA</span></h4><small>Tania · Riyadh main store · business date (closed day) · all figures are fake</small></div></div>
+        <div class="slicers"><label>Channel<select id="d9Ch"></select></label></div>
+      </div>
+      <div class="tabs" data-dash="d9"><button class="on" data-p="d9p1">Executive Overview</button><button data-p="d9p2">Five Channels</button><button data-p="d9p3">Route, Territory &amp; Vehicles</button><button data-p="d9p4">Trip Attention List</button></div>
+      <div class="page on" id="d9p1">
+        <div class="kpis" id="d9k" style="grid-template-columns:repeat(5,1fr)"></div>
+        <div class="grid g21">
+          <div class="card"><h5>Active vs. completed trips <small>last 30 days</small></h5><div class="ch"><canvas id="d9tr"></canvas></div></div>
+          <div class="card"><h5>Completion rate</h5><div class="gauge"><canvas id="d9g"></canvas><div class="val"><b id="d9gv"></b><span>trips completed</span></div></div></div>
+        </div>
+      </div>
+      <div class="page" id="d9p2">
+        <div class="grid g2">
+          <div class="card"><h5>Planned vs. completed visits by channel</h5><div class="ch"><canvas id="d9cv"></canvas></div></div>
+          <div class="card"><h5>Order value by channel</h5><div class="ch"><canvas id="d9ov"></canvas></div></div>
+        </div>
+        <div class="card mt"><h5>Five-channel operational detail</h5><div class="tbl" id="d9cd"></div></div>
+      </div>
+      <div class="page" id="d9p3">
+        <div class="card"><h5>Vehicle summary</h5><div class="tbl" id="d9vs" style="max-height:380px"></div></div>
+      </div>
+      <div class="page" id="d9p4">
+        <div class="card"><h5>Trip attention list <small>trips that are open, late or below plan first</small></h5><div class="tbl" id="d9at" style="max-height:440px"></div></div>
+      </div>
+      <div class="dfoot"><span>⚠ Demo data: all numbers are fake</span><span>Original built in Metabase · recreated for web</span></div>
+    </div>
+
+  </div>
+
+  <!-- ============ PROJECT 10 : CLARA SALES VS BUDGET ============ -->
+  <div class="proj" id="pr10">
+    <div class="phead">
+      <div><span class="num">SALES PERFORMANCE · CLARA</span><h3>Clara Global · Sales vs Budget</h3>
+      <p>A data-engineering build that compares sales across all Clara markets (GCC online and offline, UK, UAE offline, USA) against the agreed budget, daily, weekly and monthly, with a month-end forecast and a data-freshness check per channel.</p>
+      <div class="pstory mt">
+        <div><b>Problem</b>Each market sells through different platforms and currencies, and the budget lives in a separate sheet, so nobody had one view of "are we on target this month?"</div>
+        <div class="s"><b>Solution</b>Actuals from the warehouse joined to the budget sheet, with the budget prorated to a target-to-date, plus gap, achievement and forecast calculations, in a multi-tab Metabase dashboard.</div>
+        <div><b>Impact</b>One view of every market's pace against budget, through yesterday, with the lagging channels visible.</div>
+      </div></div>
+      <div class="how"><h5>How it's built</h5>
+        <ol class="flow">
+          <li><b>Sales sources</b><span>Salla, Amazon, Namshi, B2B invoices, Shopify UK, TikTok Shop</span></li>
+          <li><b>BigQuery warehouse</b><span>Synced and modeled actuals by market and channel</span></li>
+          <li><b>Budget sheet</b><span>Agreed monthly budget per market</span></li>
+          <li><b>Target logic</b><span>Target to date, achieved %, gap, month-end forecast, freshness</span></li>
+          <li><b>Metabase dashboard</b><span>Overview, weekly, daily, channels, month by month</span></li>
+        </ol>
+        <div class="chips"><span>BigQuery</span><span>Fivetran</span><span>SQL</span><span>Google Sheets</span><span>Metabase</span></div>
+      </div>
+    </div>
+
+    <div class="dash" id="d10">
+      <div class="dtop">
+        <div class="dtitle"><span class="cmark cl">CL</span><div><h4>Clara Global · Sales vs Budget <span class="demo">DEMO DATA</span></h4><small>Clara · all markets · through yesterday · SAR · all figures are fake</small></div></div>
+        <div class="slicers"><label>Market<select id="d10Mk"></select></label></div>
+      </div>
+      <div class="tabs" data-dash="d10"><button class="on" data-p="d10p1">Overview</button><button data-p="d10p2">Weekly performance</button><button data-p="d10p3">Daily &amp; distribution</button><button data-p="d10p4">Channels</button><button data-p="d10p5">Month by month</button></div>
+      <div class="page on" id="d10p1">
+        <div class="kpis" id="d10k"></div>
+        <div class="grid g21">
+          <div class="card"><h5>This month by market <small>budget · target to date · actual</small></h5><div class="ch"><canvas id="d10mk"></canvas></div></div>
+          <div class="card"><h5>Sales share by market</h5><div class="ch"><canvas id="d10sh"></canvas></div></div>
+        </div>
+        <div class="card mt"><h5>Markets summary, this month</h5><div class="tbl" id="d10ms"></div></div>
+      </div>
+      <div class="page" id="d10p2">
+        <div class="card"><h5>Weekly performance <small>bars = actual · line = target</small></h5><div class="ch"><canvas id="d10wk"></canvas></div></div>
+        <div class="card mt"><h5>Weekly sales by market <small>stacked</small></h5><div class="ch"><canvas id="d10wm"></canvas></div></div>
+      </div>
+      <div class="page" id="d10p3">
+        <div class="grid g2">
+          <div class="card"><h5>This month cumulative: actual vs target</h5><div class="ch"><canvas id="d10cum"></canvas></div></div>
+          <div class="card"><h5>Average daily sales by weekday</h5><div class="ch"><canvas id="d10wd"></canvas></div></div>
+        </div>
+        <div class="card mt"><h5>Days by daily sales range <small>histogram</small></h5><div class="ch"><canvas id="d10hi"></canvas></div></div>
+      </div>
+      <div class="page" id="d10p4">
+        <div class="grid g12">
+          <div class="card"><h5>Sales by channel, this month</h5><div class="ch tall"><canvas id="d10ch"></canvas></div></div>
+          <div class="card"><h5>Channels: this month vs same days last month</h5><div class="tbl" id="d10ct"></div></div>
+        </div>
+      </div>
+      <div class="page" id="d10p5">
+        <div class="card"><h5>Month by month: budget vs actual <small>line = % of budget reached</small></h5><div class="ch tall"><canvas id="d10mm"></canvas></div></div>
+      </div>
+      <div class="dfoot"><span>⚠ Demo data: all numbers are fake</span><span>Original built in Metabase · recreated for web</span></div>
+    </div>
+
+  </div>
+
+  <!-- ============ PROJECT 11 : ALSANIDI WHOLESALE TEAM ============ -->
+  <div class="proj" id="pr11">
+    <div class="phead">
+      <div><span class="num">SALES TEAM · ALSANIDI</span><h3>Wholesale Team Performance</h3>
+      <p>A one-page Power BI report that follows the wholesale sales team: daily and average calls per rep, monthly call share, sales against target and the value of proposed orders in the pipeline.</p>
+      <div class="pstory mt">
+        <div><b>Problem</b>Managers had no single view of rep activity (calls) next to results (sales vs. target).</div>
+        <div class="s"><b>Solution</b>A report that puts each rep's activity, achievement % and pipeline side by side, filtered by month.</div>
+        <div><b>Impact</b>Coaching conversations start from the same numbers for every rep.</div>
+      </div></div>
+      <div class="how"><h5>How it's built</h5>
+        <ol class="flow">
+          <li><b>Dynamics 365</b><span>Wholesale sales by rep</span></li>
+          <li><b>Power Apps / Forms / SharePoint Lists</b><span>Reps log calls and proposed orders. Monthly targets per rep</span></li>
+          <li><b>Power Query</b><span>Clean and join by rep and date</span></li>
+          <li><b>DAX</b><span>Achieved %, average daily calls, call share</span></li>
+          <li><b>Power BI report</b><span>Team overview page</span></li>
+        </ol>
+        <div class="chips"><span>Dynamics 365</span><span>Power Apps</span><span>Microsoft Forms</span><span>SharePoint Lists</span><span>Power Query</span><span>DAX</span><span>Power BI</span></div>
+      </div>
+    </div>
+
+    <div class="dash" id="d11">
+      <div class="dtop">
+        <div class="dtitle"><span class="cmark">AS</span><div><h4>Wholesale Team Performance <span class="demo">DEMO DATA</span></h4><small>Alsanidi · sales reps vs target · all figures are fake</small></div></div>
+        <div class="slicers"><label>Month<select id="d11M"><option value="0">July</option><option value="1">August</option><option value="2" selected>September</option></select></label></div>
+      </div>
+      <div class="tabs" data-dash="d11"><button class="on" data-p="d11p1">Team Overview</button></div>
+      <div class="page on" id="d11p1">
+        <div class="kpis k4" id="d11k"></div>
+        <div class="grid g3">
+          <div class="card"><h5>Calls today by rep</h5><div class="ch"><canvas id="d11c1"></canvas></div></div>
+          <div class="card"><h5>Average daily calls</h5><div class="ch"><canvas id="d11c2"></canvas></div></div>
+          <div class="card"><h5>Monthly call rate <small>share of team calls</small></h5><div class="ch"><canvas id="d11c3"></canvas></div></div>
+        </div>
+        <div class="grid g3 mt">
+          <div class="card"><h5>Achieved % of target</h5><div class="ch"><canvas id="d11c4"></canvas></div></div>
+          <div class="card"><h5>Target &amp; sales by rep</h5><div class="ch"><canvas id="d11c5"></canvas></div></div>
+          <div class="card"><h5>Proposed orders (SAR)</h5><div class="ch"><canvas id="d11c6"></canvas></div></div>
+        </div>
+      </div>
+      <div class="dfoot"><span>⚠ Demo data: all numbers are fake</span><span>Original built in Power BI · recreated for web</span></div>
+    </div>
+
+  </div>
   </div></div>
 </div>
-<footer>© 2026 Mahmoud Batran · Dashboards recreate client work for Alsanidi and Tania Water. All figures shown are fake.</footer>
+<footer>© 2026 Mahmoud Batran · Dashboards recreate work for Tania, Clara and Alsanidi. All figures shown are fake.</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.1/dist/chart.umd.min.js"></script>
 <script>
@@ -1348,6 +1634,110 @@ render.d6=()=>{
   document.getElementById('d6cr').innerHTML=`<table class="piv"><thead><tr><th>Region</th>${cats.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${regs.map(ri=>`<tr><td><b>${REG6[ri]}</b></td>${cats.map(c=>{const r=d6.filter(x=>x.ri===ri&&x.cat===c);const d=dosOf(sum(r,x=>x.stock),sum(r,x=>x.ads));const b=band(d);return`<td style="background:${b[1]}${d===null?'':'cc'};color:${d===null?'#8a9bbd':'#06101f'};font-weight:700;text-align:center">${d===null?'·':d}</td>`}).join('')}</tr>`).join('')}</tbody></table>`;
 };
 
+/* =============== D7: Clara Business Performance (fake) =============== */
+const W7=52;const COUNTRY=['Saudi Arabia','UAE','Kuwait','Qatar','Bahrain','Oman'];const CW=[.72,.12,.06,.04,.03,.03];
+const P7=[['Ionic Hair Dryer Pro','Styling tools',420],['Ceramic Straightener','Styling tools',310],['Curling Wand 32mm','Styling tools',260],['Argan Repair Oil','Hair care',89],['Keratin Shampoo 500ml','Hair care',65],['Keratin Mask 300ml','Hair care',79],['Scalp Serum','Hair care',119],['Heat Protect Spray','Hair care',59],['Travel Dryer Mini','Styling tools',190],['Hot Air Brush','Styling tools',340],['Silk Pillowcase','Accessories',140],['Detangling Brush','Accessories',45],['Microfiber Towel','Accessories',55],['Hair Clips Set','Accessories',29],['Volume Mousse','Hair care',49],['Bundle: Dryer + Oil','Bundles',470],['Bundle: Care Trio','Bundles',190],['Gift Box Deluxe','Bundles',560],['Color Protect Conditioner','Hair care',62],['Wide-Tooth Comb','Accessories',25]];
+const d7=[];for(let w=0;w<W7;w++){const g=1+w/W7*.35,s=1+(w%13===11?.5:0)+(w>=44&&w<=47?.35:0);P7.forEach((p,pi)=>{const q=Math.max(0,Math.round((pi<10?60-pi*4:14-pi%7)*g*s*(.7+rnd()*.6)));const disc=pi>=15?.18:(pi>=10?.12+rnd()*.15:.06+rnd()*.06);
+  COUNTRY.forEach((c,ci)=>{const qq=Math.round(q*CW[ci]*(.7+rnd()*.6));if(!qq)return;const gross=qq*p[2];d7.push({w,pi,ci,q:qq,gross,disc:gross*disc,net:gross*(1-disc),orders:Math.max(1,Math.round(qq/(1.3+rnd()*.5)))})})})}
+document.getElementById('d7Per').onchange=()=>render.d7();
+render.d7=()=>{const N=+document.getElementById('d7Per').value;const rows=d7.filter(r=>r.w>=W7-N);const net=sum(rows,r=>r.net),ord=sum(rows,r=>r.orders),q=sum(rows,r=>r.q),gr=sum(rows,r=>r.gross),ds=sum(rows,r=>r.disc);
+  document.getElementById('d7k').innerHTML=`<div class="kpi" style="--c:${C.teal}"><span>Net revenue</span><b>${usd(net)}</b><em>after discounts &amp; returns</em></div><div class="kpi" style="--c:${C.blue}"><span>Orders</span><b>${num(ord)}</b><em>Salla</em></div><div class="kpi" style="--c:${C.violet}"><span>Customers</span><b>${num(ord*.78)}</b><em>distinct</em></div><div class="kpi" style="--c:${C.amber}"><span>Avg. order value</span><b>${usd(net/ord)}</b><em>SAR per order</em></div><div class="kpi" style="--c:${C.green}"><span>Units sold</span><b>${num(q)}</b><em>avg item ${usd(net/q)}</em></div><div class="kpi" style="--c:${C.red}"><span>Discount</span><b>${pct(ds/gr)}</b><em>${usd(ds)} total</em></div>`;
+  const wk=Array.from({length:N},(_,i)=>W7-N+i);const wv=wk.map(w=>rows.filter(r=>r.w===w));const lab=wk.map(w=>'W'+(w+1));
+  mk('d7wk',{type:'bar',data:{labels:lab,datasets:[{type:'bar',label:'Net revenue',data:wv.map(r=>sum(r,x=>x.net)),backgroundColor:C.teal,borderRadius:3,yAxisID:'y'},{type:'line',label:'Orders',data:wv.map(r=>sum(r,x=>x.orders)),borderColor:C.amber,pointRadius:0,tension:.35,yAxisID:'y1'}]},options:{plugins:{legend:{position:'top',align:'end'}},scales:{y:{ticks:{callback:v=>fmt(v)}},y1:{position:'right',grid:{display:false}},x:{grid:{display:false},ticks:{maxTicksLimit:13}}}}});
+  mk('d7aov',{type:'line',data:{labels:lab,datasets:[{data:wv.map(r=>sum(r,x=>x.net)/sum(r,x=>x.orders)),borderColor:C.violet,backgroundColor:'rgba(167,139,250,.15)',fill:true,tension:.35,pointRadius:0}]},options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>usd(c.raw)}}},scales:{y:{ticks:{callback:v=>fmt(v)}},x:{grid:{display:false},ticks:{maxTicksLimit:8}}}}});
+  document.getElementById('d7ct').innerHTML=`<table><thead><tr><th>Country</th><th>Net revenue</th><th>Share</th><th></th><th>Orders</th><th>Customers</th><th>AOV</th><th>Discount</th></tr></thead><tbody>${COUNTRY.map((c,ci)=>{const r=rows.filter(x=>x.ci===ci);const n=sum(r,x=>x.net),o=sum(r,x=>x.orders);return`<tr><td>${c}</td><td>${usd(n)}</td><td>${pct(n/net)}</td><td>${barCell(n/net/CW[0]*0.8,C.teal)}</td><td>${num(o)}</td><td>${num(o*.78)}</td><td>${usd(n/o)}</td><td>${usd(sum(r,x=>x.disc))}</td></tr>`}).join('')}</tbody></table>`;
+  const pr=P7.map((p,pi)=>{const r=rows.filter(x=>x.pi===pi);const g=sum(r,x=>x.gross);return{n:p[0],c:p[1],net:sum(r,x=>x.net),q:sum(r,x=>x.q),o:sum(r,x=>x.orders),dp:sum(r,x=>x.disc)/g}}).sort((a,b)=>b.net-a.net);
+  const tb=(arr,risk)=>`<table><thead><tr><th>Product</th><th>Category</th><th>Net revenue</th><th>Units</th><th>Avg price</th><th>Discount</th></tr></thead><tbody>${arr.map(p=>`<tr><td>${p.n}</td><td style="color:var(--muted)">${p.c}</td><td>${usd(p.net)}</td><td>${num(p.q)}</td><td>${usd(p.net/p.q)}</td><td>${risk&&p.dp>.15?`<span class="pill pr">${pct(p.dp)}</span>`:pct(p.dp)}</td></tr>`).join('')}</tbody></table>`;
+  document.getElementById('d7top').innerHTML=tb(pr.slice(0,10));document.getElementById('d7bot').innerHTML=tb(pr.slice(-10).reverse(),1);
+  const cats=[...new Set(P7.map(p=>p[1]))];mk('d7cat',{type:'bar',data:{labels:cats,datasets:[{data:cats.map(c=>sum(pr.filter(p=>p.c===c),p=>p.net)),backgroundColor:PAL,borderRadius:5,barThickness:24}]},options:{indexAxis:'y',plugins:{legend:{display:false},valLabels:{on:true,f:usd}},scales:{x:{display:false,grace:'15%'},y:{grid:{display:false}}}}});
+};
+
+/* =============== D8: Marketing Performance (fake) =============== */
+const CH8=['Meta','Google','Snapchat','TikTok'];const CH8C=['#60a5fa','#34d399','#facc15','#f472b6'];
+const B8=[[5200,1.9,11,2.4],[3600,1.3,7,3.6],[2400,.9,5,2.1],[2900,1.1,4,1.7]];// spend, ctr%, cpm, roas
+const d8=[];for(let d=0;d<61;d++){const wk=(d%7===4||d%7===5)?1.15:1;CH8.forEach((c,i)=>{const sp=B8[i][0]*wk*(0.8+rnd()*.4)*(1+d/200);const cpm=B8[i][2]*(0.85+rnd()*.3);const imp=sp/cpm*1000;const cl=imp*B8[i][1]/100*(0.85+rnd()*.3);const roas=B8[i][3]*(0.75+rnd()*.5);const pv=sp*roas;d8.push({d,i,sp,imp,cl,pv,pur:Math.round(pv/310)})})}
+document.getElementById('d8Rng').onchange=()=>render.d8();
+const agg8=r=>{const sp=sum(r,x=>x.sp),imp=sum(r,x=>x.imp),cl=sum(r,x=>x.cl),pv=sum(r,x=>x.pv),pur=sum(r,x=>x.pur);return{sp,imp,cl,pv,pur,roas:pv/sp,ctr:cl/imp,cpm:sp/imp*1000,cpc:sp/cl}};
+const ss=(a,b,lab,f,good)=>{const g=a/b-1;const up=g>=0;return`<em class="${(up===good)?'up':'dn'}">${up?'▲':'▼'} ${pct(Math.abs(g))} vs ${lab}</em>`};
+render.d8=()=>{const N=+document.getElementById('d8Rng').value;const Y=59,P=58,L=52,T=60;
+  const day=dd=>agg8(d8.filter(r=>r.d===dd));const y=day(Y),p=day(P),t=agg8(d8.filter(r=>r.d===T).map(r=>({...r,sp:r.sp*.42,imp:r.imp*.42,cl:r.cl*.42,pv:r.pv*.42,pur:Math.round(r.pur*.42)})));
+  document.getElementById('d8k1').innerHTML=`<div class="kpi" style="--c:${C.teal}"><span>Ad spend: today so far</span><b>${usd(t.sp)}</b><em>as of 11:00</em></div><div class="kpi" style="--c:${C.blue}"><span>Purchases: today so far</span><b>${num(t.pur)}</b><em>platform-attributed</em></div><div class="kpi" style="--c:${C.violet}"><span>Ad spend: yesterday</span><b>${usd(y.sp)}</b>${ss(y.sp,p.sp,'prev day',0,true)}</div><div class="kpi" style="--c:${C.green}"><span>ROAS: yesterday</span><b>${y.roas.toFixed(2)}×</b>${ss(y.roas,p.roas,'prev day',0,true)}</div><div class="kpi" style="--c:${C.amber}"><span>Purchases: yesterday</span><b>${num(y.pur)}</b>${ss(y.pur,p.pur,'prev day',0,true)}</div><div class="kpi" style="--c:${C.red}"><span>CPC: yesterday</span><b>SAR ${y.cpc.toFixed(2)}</b>${ss(y.cpc,p.cpc,'prev day',0,false)}</div>`;
+  const cmpT=(a,b,lb)=>`<table><thead><tr><th>Channel</th><th>Spend yesterday</th><th>Spend ${lb}</th><th>ROAS yesterday</th><th>ROAS ${lb}</th><th>Purchases yesterday</th><th>Purchases ${lb}</th><th>CPC yesterday</th></tr></thead><tbody>${CH8.map((c,i)=>{const A=agg8(d8.filter(r=>r.d===a&&r.i===i)),B=agg8(d8.filter(r=>r.d===b&&r.i===i));const col=(x,y)=>`style="color:${x>=y?C.green:C.red}"`;return`<tr><td><b style="color:${CH8C[i]}">●</b> ${c}</td><td>${usd(A.sp)}</td><td>${usd(B.sp)}</td><td ${col(A.roas,B.roas)}>${A.roas.toFixed(2)}×</td><td>${B.roas.toFixed(2)}×</td><td ${col(A.pur,B.pur)}>${num(A.pur)}</td><td>${num(B.pur)}</td><td>SAR ${A.cpc.toFixed(2)}</td></tr>`}).join('')}</tbody></table>`;
+  document.getElementById('d8t1').innerHTML=cmpT(Y,P,'prev day');document.getElementById('d8t2').innerHTML=cmpT(Y,L,'same day LW');
+  const rows=d8.filter(r=>r.d<=Y&&r.d>Y-N);const A=agg8(rows);
+  document.getElementById('d8k2').innerHTML=`<div class="kpi" style="--c:${C.teal}"><span>All spend</span><b>${usd(A.sp)}</b><em>last ${N} days</em></div><div class="kpi" style="--c:${C.green}"><span>Purchase value</span><b>${usd(A.pv)}</b><em>platform-attributed</em></div><div class="kpi" style="--c:${C.blue}"><span>Blended ROAS</span><b>${A.roas.toFixed(2)}×</b><em>value ÷ spend</em></div><div class="kpi" style="--c:${C.violet}"><span>Impressions</span><b>${fmt(A.imp)}</b><em>CPM SAR ${A.cpm.toFixed(1)}</em></div><div class="kpi" style="--c:${C.amber}"><span>Clicks</span><b>${fmt(A.cl)}</b><em>CTR ${pct(A.ctr)}</em></div><div class="kpi" style="--c:${C.red}"><span>Purchases</span><b>${num(A.pur)}</b><em>all channels</em></div>`;
+  const days=Array.from({length:N},(_,k)=>Y-N+1+k);const dl=days.map(dd=>{const dt=new Date(Date.UTC(2026,9,12+dd));return dt.getUTCDate()+'/'+(dt.getUTCMonth()+1)});
+  mk('d8sp',{type:'bar',data:{labels:dl,datasets:CH8.map((c,i)=>({label:c,data:days.map(dd=>sum(d8.filter(r=>r.d===dd&&r.i===i),x=>x.sp)),backgroundColor:CH8C[i],stack:'s'}))},options:{plugins:{legend:{position:'top',align:'end'},tooltip:{mode:'index',intersect:false,callbacks:{label:c=>c.dataset.label+': '+usd(c.raw)}}},scales:{x:{stacked:true,grid:{display:false},ticks:{maxTicksLimit:10}},y:{stacked:true,ticks:{callback:v=>fmt(v)}}}}});
+  const bc=CH8.map((c,i)=>agg8(rows.filter(r=>r.i===i)));
+  mk('d8pie',{type:'doughnut',data:{labels:CH8,datasets:[{data:bc.map(b=>b.sp),backgroundColor:CH8C,borderWidth:0}]},options:{cutout:'62%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.label+': '+usd(c.raw)}}}}});
+  mk('d8roas',{type:'bar',data:{labels:CH8,datasets:[{data:bc.map(b=>+b.roas.toFixed(2)),backgroundColor:CH8C,borderRadius:6,barPercentage:.55}]},options:{plugins:{legend:{display:false},valLabels:{on:true,f:v=>v+'×'}},scales:{y:{display:false,grace:'15%'},x:{grid:{display:false}}}}});
+  mk('d8ctr',{type:'bar',data:{labels:CH8,datasets:[{data:bc.map(b=>+(b.ctr*100).toFixed(2)),backgroundColor:CH8C,borderRadius:6,barPercentage:.55}]},options:{plugins:{legend:{display:false},valLabels:{on:true,f:v=>v+'%'}},scales:{y:{display:false,grace:'15%'},x:{grid:{display:false}}}}});
+  document.getElementById('d8sum').innerHTML=`<table><thead><tr><th>Channel</th><th>Spend</th><th>Impressions</th><th>Clicks</th><th>CTR</th><th>CPM</th><th>Purchases</th><th>Purchase value</th><th>ROAS</th></tr></thead><tbody>${bc.map((b,i)=>`<tr><td><b style="color:${CH8C[i]}">●</b> ${CH8[i]}</td><td>${usd(b.sp)}</td><td>${fmt(b.imp)}</td><td>${fmt(b.cl)}</td><td>${pct(b.ctr)}</td><td>SAR ${b.cpm.toFixed(1)}</td><td>${num(b.pur)}</td><td>${usd(b.pv)}</td><td>${pill(Math.min(b.roas/3,1.2))} ${b.roas.toFixed(2)}×</td></tr>`).join('')}</tbody><tfoot><tr><td>Total</td><td>${usd(A.sp)}</td><td>${fmt(A.imp)}</td><td>${fmt(A.cl)}</td><td>${pct(A.ctr)}</td><td>SAR ${A.cpm.toFixed(1)}</td><td>${num(A.pur)}</td><td>${usd(A.pv)}</td><td>${A.roas.toFixed(2)}×</td></tr></tfoot></table>`;
+};
+
+/* =============== D9: OMS Riyadh Five-Channel (fake) =============== */
+const CH9=['Home Delivery','Pre-Sale','Companies','HORECA','Key Account'];const CH9W=[.34,.3,.14,.12,.1];
+const DRV=['A. Hassan','M. Saleh','K. Farouk','S. Nabil','R. Ahmed','Y. Karim','T. Adel','O. Samir','H. Fathy','B. Lotfy','N. Magdy','E. Hamdy','F. Reda','G. Wael','I. Tarek','J. Sherif','L. Yasser','Z. Emad'];
+const trips9=[];let tid=88400;DRV.forEach((dr,di)=>{const nt=1+(di%3===0?1:0);for(let k=0;k<nt;k++){const ci=di%5===4?4:(di%5);const chs=[CH9[ci]].concat(di%4===0?[CH9[(ci+1)%5]]:[]);const ps=ri(8,26);const st=rnd();const state=st<.62?'Completed':st<.82?'Active':st<.92?'Below plan':'Not started';
+  const cs=state==='Completed'?ps:state==='Active'?Math.round(ps*(.4+rnd()*.4)):state==='Below plan'?Math.round(ps*(.5+rnd()*.3)):0;const ords=Math.round(cs*(.8+rnd()*.3));
+  trips9.push({id:tid++,drv:dr,veh:'RYD-'+(2100+di*7),code:'V'+(300+di),ci,chs,state,ps,cs,ords,val:ords*ri(180,900)*(ci===2||ci===4?2.2:1),cart:Math.round(ps*ri(18,60)),start:`0${5+k*5}:${ri(10,55)}`,end:state==='Completed'?`${11+k*5}:${ri(10,55)}`:'—'})}});
+const s9=document.getElementById('d9Ch');s9.innerHTML='<option value="all">All channels</option>'+CH9.map((c,i)=>`<option value="${i}">${c}</option>`).join('');s9.onchange=()=>render.d9();
+render.d9=()=>{const F=s9.value;const T=trips9.filter(t=>F==='all'||t.ci==F);const comp=T.filter(t=>t.state==='Completed').length;const act=T.filter(t=>t.state==='Active').length;const cr=comp/T.length;
+  document.getElementById('d9k').innerHTML=`<div class="kpi" style="--c:${C.blue}"><span>Relevant trips</span><b>${T.length}</b><em>business date</em></div><div class="kpi" style="--c:${C.green}"><span>Completed trips</span><b>${comp}</b><em>${pct(cr)}</em></div><div class="kpi" style="--c:${C.amber}"><span>Active trips</span><b>${act}</b><em>still on route</em></div><div class="kpi" style="--c:${C.violet}"><span>Vehicles in use</span><b>${new Set(T.map(t=>t.veh)).size}</b><em>distinct</em></div><div class="kpi" style="--c:${C.teal}"><span>Cartons loaded</span><b>${num(sum(T,t=>t.cart))}</b><em>all trips</em></div>
+  <div class="kpi" style="--c:${C.blue}"><span>Planned visits</span><b>${num(sum(T,t=>t.ps))}</b><em>customer stops</em></div><div class="kpi" style="--c:${C.green}"><span>Completed visits</span><b>${num(sum(T,t=>t.cs))}</b><em>${pct(sum(T,t=>t.cs)/sum(T,t=>t.ps))}</em></div><div class="kpi" style="--c:${C.teal}"><span>Orders</span><b>${num(sum(T,t=>t.ords))}</b><em>captured</em></div><div class="kpi" style="--c:${C.amber}"><span>Order value</span><b>${usd(sum(T,t=>t.val))}</b><em>SAR</em></div><div class="kpi" style="--c:${C.red}"><span>Needs attention</span><b>${T.filter(t=>t.state!=='Completed').length}</b><em>open / below plan</em></div>`;
+  const days=Array.from({length:30},(_,i)=>i+1);const base=T.length;mk('d9tr',{type:'line',data:{labels:days.map(d=>'D-'+(30-d)),datasets:[{label:'Completed',data:days.map(d=>Math.round(base*(.55+rnd()*.25))),borderColor:C.green,tension:.35,pointRadius:0},{label:'Active',data:days.map(d=>Math.round(base*(.1+rnd()*.15))),borderColor:C.amber,tension:.35,pointRadius:0},{label:'Relevant',data:days.map(d=>Math.round(base*(.95+rnd()*.15))),borderColor:C.muted,borderDash:[5,4],pointRadius:0}]},options:{plugins:{legend:{position:'top',align:'end'}},scales:{x:{grid:{display:false},ticks:{maxTicksLimit:10}}}}});
+  gauge('d9g',cr,cr>=.8?C.green:cr>=.6?C.amber:C.red);document.getElementById('d9gv').textContent=pct(cr);
+  const cs=CH9.map((c,i)=>{const t=trips9.filter(x=>x.ci===i);return{c,i,rt:t.length,ct:t.filter(x=>x.state==='Completed').length,at:t.filter(x=>x.state==='Active').length,veh:new Set(t.map(x=>x.veh)).size,pv:sum(t,x=>x.ps),cv:sum(t,x=>x.cs),o:sum(t,x=>x.ords),val:sum(t,x=>x.val)}});
+  const hl=x=>F==='all'||F==x.i;
+  mk('d9cv',{type:'bar',data:{labels:CH9,datasets:[{label:'Planned visits',data:cs.map(x=>x.pv),backgroundColor:cs.map(x=>hl(x)?'rgba(96,165,250,.45)':'#1b2742'),borderRadius:4},{label:'Completed visits',data:cs.map(x=>x.cv),backgroundColor:cs.map(x=>hl(x)?C.teal:'#1b2742'),borderRadius:4}]},options:{plugins:{legend:{position:'top',align:'end'}},scales:{x:{grid:{display:false}}}}});
+  mk('d9ov',{type:'bar',data:{labels:CH9,datasets:[{data:cs.map(x=>x.val),backgroundColor:cs.map((x,i)=>hl(x)?PAL[i]:'#1b2742'),borderRadius:5,barThickness:22}]},options:{indexAxis:'y',plugins:{legend:{display:false},valLabels:{on:true,f:usd}},scales:{x:{display:false,grace:'18%'},y:{grid:{display:false}}}}});
+  document.getElementById('d9cd').innerHTML=`<table><thead><tr><th>Channel</th><th>Relevant trips</th><th>Active</th><th>Completed</th><th>Vehicles</th><th>Planned visits</th><th>Completed visits</th><th>Open visits</th><th>Visit completion</th><th>Orders</th><th>Order value</th></tr></thead><tbody>${cs.map(x=>`<tr class="${hl(x)?'':'dim'}"><td>${x.c}</td><td>${x.rt}</td><td>${x.at}</td><td>${x.ct}</td><td>${x.veh}</td><td>${x.pv}</td><td>${x.cv}</td><td>${x.pv-x.cv}</td><td>${pill(x.cv/x.pv)}</td><td>${x.o}</td><td>${usd(x.val)}</td></tr>`).join('')}</tbody></table>`;
+  document.getElementById('d9vs').innerHTML=`<table><thead><tr><th>Vehicle</th><th>Code</th><th>Driver</th><th>Channels</th><th>Trips</th><th>Planned stops</th><th>Completed stops</th><th></th><th>Orders</th><th>First start</th><th>Last end</th></tr></thead><tbody>${[...new Set(T.map(t=>t.veh))].map(v=>{const t=T.filter(x=>x.veh===v);const ps=sum(t,x=>x.ps),c=sum(t,x=>x.cs);return`<tr><td>${v}</td><td style="color:var(--muted)">${t[0].code}</td><td>${t[0].drv}</td><td>${[...new Set(t.flatMap(x=>x.chs))].join(', ')}</td><td>${t.length}</td><td>${ps}</td><td>${c}</td><td>${barCell(c/ps)}</td><td>${sum(t,x=>x.ords)}</td><td>${t[0].start}</td><td>${t[t.length-1].end}</td></tr>`}).join('')}</tbody></table>`;
+  const ord={'Not started':0,'Below plan':1,'Active':2,'Completed':3};const sc={'Not started':'pr','Below plan':'pa','Active':'pa','Completed':'pg'};
+  document.getElementById('d9at').innerHTML=`<table><thead><tr><th>Trip</th><th>Driver</th><th>Vehicle</th><th>Channels</th><th>State</th><th>Planned stops</th><th>Completed</th><th>Orders</th><th>Order value</th></tr></thead><tbody>${[...T].sort((a,b)=>ord[a.state]-ord[b.state]||a.cs/a.ps-b.cs/b.ps).map(t=>`<tr><td>#${t.id}</td><td>${t.drv}</td><td>${t.veh}</td><td>${t.chs.join(', ')}</td><td><span class="pill ${sc[t.state]}">${t.state}</span></td><td>${t.ps}</td><td>${t.cs}</td><td>${t.ords}</td><td>${usd(t.val)}</td></tr>`).join('')}</tbody></table>`;
+};
+
+/* =============== D10: Clara Global Sales vs Budget (fake) =============== */
+const MK10=['GCC Online','GCC Offline','UK','UAE Offline','USA'];const MB10=[2.6e6,1.1e6,.62e6,.35e6,.18e6];const MA10=[1.03,.86,.94,.71,.58];
+const CHN10=[['Salla store',0,.62],['Amazon.sa',0,.26],['Namshi',0,.12],['B2B invoices',1,1],['Shopify UK',2,.48],['TikTok Shop UK',2,.22],['Amazon.co.uk',2,.30],['UAE retail partners',3,1],['US launch',4,1]];
+const DAY10=24,DIM=30;const d10=[];for(let d=1;d<=DIM;d++){const dow=new Date(Date.UTC(2026,10,d)).getUTCDay();MK10.forEach((m,mi)=>{const dayB=MB10[mi]/DIM*(dow===4||dow===5?1.2:dow===0?.85:1);d10.push({d,mi,tgt:dayB,act:d<=DAY10?dayB*MA10[mi]*(0.65+rnd()*.7):null,units:d<=DAY10?Math.round(dayB*MA10[mi]/115*(0.7+rnd()*.6)):null})})}
+const MON10=['Aug','Sep','Oct','Nov','Dec','Jan','Feb','Mar','Apr'];const MB10sum=MB10.reduce((a,b)=>a+b,0);const MM10=MON10.map((m,i)=>({m,bud:i<3?null:(5.2e6*(1+(i-3)*.06)*(i===4?1.25:1)),act:i<=3?4.86e6*(0.8+i*.07)*(0.92+rnd()*.12):null}));MM10[3].act=null;MM10[3].bud=MB10sum;
+const s10=document.getElementById('d10Mk');s10.innerHTML='<option value="all">All markets</option>'+MK10.map((m,i)=>`<option value="${i}">${m}</option>`).join('');s10.onchange=()=>render.d10();
+render.d10=()=>{const M=s10.value;const R=d10.filter(r=>M==='all'||r.mi==M);const past=R.filter(r=>r.d<=DAY10);const act=sum(past,r=>r.act),tgt=sum(past,r=>r.tgt),bud=sum(R,r=>r.tgt),fc=act/DAY10*DIM,ach=act/tgt;
+  document.getElementById('d10k').innerHTML=`<div class="kpi" style="--c:${C.teal}"><span>Month to date</span><b>${usd(act)}</b><em>through day ${DAY10}</em></div><div class="kpi" style="--c:${C.blue}"><span>Target to date</span><b>${usd(tgt)}</b><em>prorated budget</em></div><div class="kpi" style="--c:${ach>=1?C.green:C.amber}"><span>Achieved vs target</span><b>${pct(ach)}</b><em class="${ach>=1?'up':'dn'}">${ach>=1?'on track':'behind pace'}</em></div><div class="kpi" style="--c:${C.red}"><span>Gap to target</span><b>${usd(act-tgt)}</b><em>to date</em></div><div class="kpi" style="--c:${C.violet}"><span>Month budget</span><b>${usd(bud)}</b><em>full month</em></div><div class="kpi" style="--c:${C.amber}"><span>Month-end forecast</span><b>${usd(fc)}</b><em>${pct(fc/bud)} of budget</em></div>`;
+  const mk_=MK10.map((m,mi)=>{const r=d10.filter(x=>x.mi===mi);const p=r.filter(x=>x.d<=DAY10);return{m,mi,bud:sum(r,x=>x.tgt),tgt:sum(p,x=>x.tgt),act:sum(p,x=>x.act),u:sum(p,x=>x.units)}});const hl=x=>M==='all'||M==x.mi;
+  mk('d10mk',{type:'bar',data:{labels:MK10,datasets:[{label:'Month budget',data:mk_.map(x=>x.bud),backgroundColor:'rgba(138,155,189,.35)',borderRadius:4},{label:'Target to date',data:mk_.map(x=>x.tgt),backgroundColor:'rgba(96,165,250,.55)',borderRadius:4},{label:'Actual to date',data:mk_.map(x=>x.act),backgroundColor:mk_.map(x=>hl(x)?C.teal:'#1b3a44'),borderRadius:4}]},options:{plugins:{legend:{position:'top',align:'end'},tooltip:{callbacks:{label:c=>c.dataset.label+': '+usd(c.raw)}}},scales:{y:{ticks:{callback:v=>fmt(v)}},x:{grid:{display:false}}}}});
+  mk('d10sh',{type:'doughnut',data:{labels:MK10,datasets:[{data:mk_.map(x=>x.act),backgroundColor:PAL,borderWidth:0}]},options:{cutout:'62%',plugins:{legend:{position:'bottom',labels:{font:{size:10}}},tooltip:{callbacks:{label:c=>c.label+': '+usd(c.raw)}}}}});
+  document.getElementById('d10ms').innerHTML=`<table><thead><tr><th>Market</th><th>Sales this month</th><th>Target to date</th><th>Achieved</th><th></th><th>Gap to target</th><th>Month budget</th><th>Month-end forecast</th><th>Units</th></tr></thead><tbody>${mk_.map(x=>`<tr class="${hl(x)?'':'dim'}"><td>${x.m}</td><td>${usd(x.act)}</td><td>${usd(x.tgt)}</td><td>${pill(x.act/x.tgt)}</td><td>${barCell(x.act/x.tgt)}</td><td style="color:${x.act>=x.tgt?C.green:C.red}">${usd(x.act-x.tgt)}</td><td>${usd(x.bud)}</td><td>${usd(x.act/DAY10*DIM)}</td><td>${num(x.u)}</td></tr>`).join('')}</tbody></table>`;
+  const wks=[[1,7],[8,14],[15,21],[22,24]];const wv=wks.map(([a,b])=>({a:sum(past.filter(r=>r.d>=a&&r.d<=b),r=>r.act),t:sum(R.filter(r=>r.d>=a&&r.d<=b),r=>r.tgt)}));const wl=wks.map(([a,b])=>`${a}–${b} Nov`);
+  mk('d10wk',{type:'bar',data:{labels:wl,datasets:[{type:'bar',label:'Actual',data:wv.map(w=>w.a),backgroundColor:wv.map(w=>w.a>=w.t?C.green:C.teal),borderRadius:6,barPercentage:.5},{type:'line',label:'Target',data:wv.map(w=>w.t),borderColor:C.amber,borderDash:[5,4],pointRadius:4}]},options:{plugins:{legend:{position:'top',align:'end'},tooltip:{callbacks:{label:c=>c.dataset.label+': '+usd(c.raw)}}},scales:{y:{ticks:{callback:v=>fmt(v)}},x:{grid:{display:false}}}}});
+  mk('d10wm',{type:'bar',data:{labels:wl,datasets:MK10.map((m,mi)=>({label:m,data:wks.map(([a,b])=>sum(d10.filter(r=>r.mi===mi&&r.d>=a&&r.d<=b&&r.d<=DAY10),r=>r.act)),backgroundColor:PAL[mi],stack:'s'}))},options:{plugins:{legend:{position:'top',labels:{font:{size:10}}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+usd(c.raw)}}},scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,ticks:{callback:v=>fmt(v)}}}}});
+  let ca=0,ct=0;const days=Array.from({length:DIM},(_,i)=>i+1);const dA=days.map(d=>d<=DAY10?sum(R.filter(r=>r.d===d),r=>r.act):null),dT=days.map(d=>sum(R.filter(r=>r.d===d),r=>r.tgt));
+  mk('d10cum',{type:'line',data:{labels:days,datasets:[{label:'Actual cumulative',data:dA.map(v=>v===null?null:(ca+=v)),borderColor:C.teal,backgroundColor:'rgba(45,212,191,.12)',fill:true,pointRadius:0,tension:.25},{label:'Target cumulative',data:dT.map(v=>ct+=v),borderColor:C.amber,borderDash:[5,4],pointRadius:0}]},options:{plugins:{legend:{position:'top',align:'end'},tooltip:{callbacks:{label:c=>c.dataset.label+': '+usd(c.raw)}}},scales:{y:{ticks:{callback:v=>fmt(v)}},x:{grid:{display:false}}}}});
+  const wdn=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];const wdv=wdn.map((_,w)=>{const ds=days.filter(d=>d<=DAY10&&new Date(Date.UTC(2026,10,d)).getUTCDay()===w);return sum(ds,d=>dA[d-1])/(ds.length||1)});
+  mk('d10wd',{type:'bar',data:{labels:wdn,datasets:[{data:wdv,backgroundColor:wdv.map(v=>v===Math.max(...wdv)?C.amber:C.teal),borderRadius:5}]},options:{plugins:{legend:{display:false},valLabels:{on:true,f:fmt}},scales:{y:{display:false,grace:'15%'},x:{grid:{display:false}}}}});
+  const vals=dA.filter(v=>v!==null);const mx=Math.max(...vals),mn=Math.min(...vals),bk=6,st=(mx-mn)/bk;const hist=Array.from({length:bk},(_,i)=>vals.filter(v=>v>=mn+i*st&&(i===bk-1?v<=mx:v<mn+(i+1)*st)).length);
+  mk('d10hi',{type:'bar',data:{labels:hist.map((_,i)=>fmt(mn+i*st)+'–'+fmt(mn+(i+1)*st)),datasets:[{data:hist,backgroundColor:C.violet,borderRadius:4,barPercentage:.9,categoryPercentage:.95}]},options:{plugins:{legend:{display:false},valLabels:{on:true,f:v=>v+' d'}},scales:{y:{display:false,grace:'15%'},x:{grid:{display:false}}}}});
+  const ch=CHN10.filter(c=>M==='all'||c[1]==M).map(([n,mi,w])=>{const a=sum(d10.filter(r=>r.mi===mi&&r.d<=DAY10),r=>r.act)*w;return{n,m:MK10[mi],a,lm:a/(0.85+rnd()*.3),u:Math.round(a/115)}}).sort((a,b)=>b.a-a.a);const tot=sum(ch,c=>c.a);
+  mk('d10ch',{type:'bar',data:{labels:ch.map(c=>c.n),datasets:[{data:ch.map(c=>c.a),backgroundColor:ch.map(c=>PAL[MK10.indexOf(c.m)]),borderRadius:5,barThickness:20}]},options:{indexAxis:'y',plugins:{legend:{display:false},valLabels:{on:true,f:usd}},scales:{x:{display:false,grace:'20%'},y:{grid:{display:false}}}}});
+  document.getElementById('d10ct').innerHTML=`<table><thead><tr><th>Market</th><th>Channel</th><th>This month</th><th>Same days last month</th><th>Change</th><th>Share</th><th>Units</th></tr></thead><tbody>${ch.map(c=>`<tr><td style="color:var(--muted)">${c.m}</td><td>${c.n}</td><td>${usd(c.a)}</td><td>${usd(c.lm)}</td><td style="color:${c.a>=c.lm?C.green:C.red}">${c.a>=c.lm?'+':''}${pct(c.a/c.lm-1)}</td><td>${pct(c.a/tot)}</td><td>${num(c.u)}</td></tr>`).join('')}</tbody></table>`;
+  const mmA=MM10.map((x,i)=>i===3?sum(d10.filter(r=>r.d<=DAY10),r=>r.act):x.act);
+  mk('d10mm',{type:'bar',data:{labels:MON10,datasets:[{type:'bar',label:'Budget',data:MM10.map(x=>x.bud),backgroundColor:'rgba(96,165,250,.4)',borderRadius:4,yAxisID:'y'},{type:'bar',label:'Actual',data:mmA,backgroundColor:C.teal,borderRadius:4,yAxisID:'y'},{type:'line',label:'% of budget reached',data:MM10.map((x,i)=>x.bud&&mmA[i]?+(mmA[i]/x.bud*100).toFixed(0):null),borderColor:C.amber,yAxisID:'y1',pointRadius:5}]},options:{plugins:{legend:{position:'top',align:'end'},tooltip:{callbacks:{label:c=>c.dataset.label+': '+(c.datasetIndex===2?c.raw+'%':usd(c.raw))}}},scales:{y:{ticks:{callback:v=>fmt(v)}},y1:{position:'right',grid:{display:false},ticks:{callback:v=>v+'%'},suggestedMin:0,suggestedMax:120},x:{grid:{display:false}}}}});
+};
+
+/* =============== D11: Alsanidi Wholesale Team (fake) =============== */
+const REP=['Khaled','Sami','Nader','Fahad','Yousef'];const RC=['#60a5fa','#1e40af','#fb923c','#7c3aed','#2dd4bf'];
+const d11=[0,1,2].map(m=>REP.map((r,i)=>{const tgt=[120e3,140e3,150e3,190e3,1150e3][i]*(1+m*.05);const ach=[.78,.92,1.08,.95,.88][i]*(0.9+rnd()*.2)+m*.03;return{r,tgt,sales:tgt*ach,today:ri(4,18),avg:ri(6,15)+i%2,calls:ri(180,420),prop:ri(8,60)*1e3}}));
+document.getElementById('d11M').onchange=()=>render.d11();
+render.d11=()=>{const D=d11[+document.getElementById('d11M').value];const T=sum(D,x=>x.tgt),S=sum(D,x=>x.sales),Cl=sum(D,x=>x.calls);
+  document.getElementById('d11k').innerHTML=`<div class="kpi" style="--c:${C.blue}"><span>Team target</span><b>${usd(T)}</b><em>${REP.length} reps</em></div><div class="kpi" style="--c:${C.teal}"><span>Team sales</span><b>${usd(S)}</b><em class="${S>=T?'up':'dn'}">${pct(S/T)} of target</em></div><div class="kpi" style="--c:${C.amber}"><span>Calls this month</span><b>${num(Cl)}</b><em>${num(sum(D,x=>x.today))} today</em></div><div class="kpi" style="--c:${C.violet}"><span>Proposed orders</span><b>${usd(sum(D,x=>x.prop))}</b><em>pipeline (SAR)</em></div>`;
+  const bar=(id,data,f,extra)=>mk(id,{type:'bar',data:{labels:REP,datasets:[{data,backgroundColor:RC,borderRadius:5,barPercentage:.6}]},options:{plugins:{legend:{display:false},valLabels:{on:true,f}},scales:{y:{display:false,grace:'18%',...(extra||{})},x:{grid:{display:false}}}}});
+  bar('d11c1',D.map(x=>x.today),v=>v);bar('d11c2',D.map(x=>x.avg),v=>v);bar('d11c3',D.map(x=>+(x.calls/Cl*100).toFixed(0)),v=>v+'%');
+  bar('d11c4',D.map(x=>+((x.sales/x.tgt-1)*100).toFixed(0)),v=>(v>0?'+':'')+v+'%');
+  mk('d11c5',{type:'bar',data:{labels:REP,datasets:[{label:'Target',data:D.map(x=>x.tgt),backgroundColor:'rgba(96,165,250,.45)',borderRadius:4},{label:'Sales',data:D.map(x=>x.sales),backgroundColor:D.map(x=>x.sales>=x.tgt?C.green:C.teal),borderRadius:4}]},options:{plugins:{legend:{position:'top',align:'end'},tooltip:{callbacks:{label:c=>c.dataset.label+': '+usd(c.raw)}}},scales:{y:{type:'logarithmic',ticks:{callback:v=>fmt(v)}},x:{grid:{display:false}}}}});
+  bar('d11c6',D.map(x=>x.prop),fmt);
+};
+
 /* ===== v2: theme, menu, filters, case-study modal ===== */
 (function(){try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}})();
 document.getElementById('themeBtn').onclick=()=>{const h=document.documentElement;const t=h.dataset.theme==='light'?'dark':'light';h.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}};
@@ -1356,8 +1746,13 @@ document.getElementById('filters').addEventListener('click',e=>{const b=e.target
   document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
   document.querySelectorAll('.ccard').forEach(c=>c.classList.toggle('hide',b.dataset.f!=='all'&&c.dataset.f!==b.dataset.f))});
 const FLOWS={
- pr5:[['🗄️','SAP','Billing documents'],['☁️','GCP ingest & store','Hourly extracts'],['🧹','Transform & clean','De-dup · cases · targets'],['📐','Business logic','Truck avg · drop size'],['🖥️','Web app','JS dashboard · SSO']],
- pr6:[['🗄️','SAP','Stock + net sales'],['☁️','GCP storage','Daily extracts'],['🧮','SQL transforms','14-day ADS · DOS'],['🚦','Urgency logic','Stock-out · replenish'],['📊','Metabase','3 linked tabs']],
+ pr5:[['🗄️','SAP billing','Customer · product'],['🟥','Amazon Redshift','Replicated SAP data'],['🧾','Governed SQL view','Item grain · returns · credits'],['✅','Validation','Checked vs. source'],['🖥️','Sales dashboard','Daily use']],
+ pr6:[['🗄️','SAP MATDOC','17M rows'],['🟥','Amazon Redshift','Replicated'],['🧮','CDS-equivalent SQL','Key-date stock'],['🧪','Regression tests','0 diffs · 4 key dates'],['📊','Metabase','Days of Supply']],
+ pr7:[['🛒','Salla','Raw JSON orders'],['🥉','BigQuery Bronze','Raw payloads'],['🥈','BigQuery Silver','Transformed'],['🧩','Order-line model','Dedup · allocation'],['📊','Metabase','Reconciled sales']],
+ pr9:[['🚚','OMS raw tables','Trips · stops · vehicles'],['🧹','Data-quality fixes','Dedup · IDs · dates'],['🧮','KPI SQL','Trips · visits · value'],['🔎','Metabase questions','Business date'],['📊','4-tab dashboard','Attention list']],
+ pr10:[['🛒','Sales sources','Salla · Amazon · Shopify…'],['🟦','BigQuery','Warehouse actuals'],['📄','Budget sheet','Monthly per market'],['🎯','Target logic','To date · gap · forecast'],['📊','Metabase','5 tabs']],
+ pr11:[['🗄️','Dynamics 365','Sales by rep'],['📱','Power Apps / Forms','Calls · proposals'],['🔧','Power Query','Join by rep & date'],['🧮','DAX','Achieved % · call share'],['📊','Power BI','Team overview']],
+ pr8:[['📣','4 ad platforms','FB · Google · Snap · TikTok'],['🧩','Platform models','Standard metrics'],['💱','SAR currency','Unified'],['🔗','Cross-platform model','One layer'],['📊','Marketing dashboard','Performance']],
  pr1:[['📑','Excel exports','Sales · budget · products'],['🔧','Power Query','Clean · unpivot · map'],['⭐','Star schema + DAX','Achievement · variance'],['📊','Power BI','7 pages'],['🐍','Python pipeline','In progress',1]],
  pr4:[['🗄️','D365 OData','Sales transactions'],['🌊','Dataflow Gen2','Fabric · Power Query'],['⏱️','Incremental refresh','RangeStart / RangeEnd'],['🔁','Scheduled','Daily, automatic'],['📊','Power BI','7 pages']],
  pr2:[['🗄️','D365 F&O','Sales · stock · items'],['📄','Excel sheets','Proposed order · costs'],['🔗','Composite model','Shared item keys'],['🧮','DAX','Coverage · gap · YoY'],['📊','Power BI','2 pages']],
@@ -1365,14 +1760,14 @@ const FLOWS={
 const arrow='<div class="darr"><svg viewBox="0 0 54 16"><line x1="2" y1="8" x2="44" y2="8"/><path d="M44 3 L52 8 L44 13 Z"/></svg></div>';
 document.querySelectorAll('.modal .proj').forEach(p=>{const f=FLOWS[p.id];if(!f)return;const d=document.createElement('div');d.className='diagram';
   d.innerHTML='<h5>Pipeline</h5><div class="dflow">'+f.map(n=>`<div class="dnode${n[3]?' wip':''}"><span class="di">${n[0]}</span><b>${n[1]}</b><span>${n[2]}</span></div>`).join(arrow)+'</div>';
-  p.insertBefore(d,p.querySelector('.dash'))});
+  p.insertBefore(d,p.querySelector('.dash')||p.querySelector('.note-card'))});
 const ORDER=[...document.querySelectorAll('.ccard')].map(c=>c.dataset.p);
 const modal=document.getElementById('modal');let cur=null;
 function openCase(id,push){cur=id;const card=document.querySelector(`.ccard[data-p=${id}]`);
   document.getElementById('mtitle').innerHTML=card.querySelector('h3').textContent+'<small>'+card.querySelector('small').textContent+'</small>';
   modal.querySelectorAll('.proj').forEach(p=>p.classList.toggle('on',p.id===id));
   modal.classList.add('on');document.body.classList.add('lock');modal.scrollTop=0;
-  const d=document.querySelector('#'+id+' .dash').id;requestAnimationFrame(()=>render[d]());
+  const dd=document.querySelector('#'+id+' .dash');if(dd)requestAnimationFrame(()=>render[dd.id]());
   if(push!==false)history.replaceState(null,'','#case-'+id);}
 function closeCase(){modal.classList.remove('on');document.body.classList.remove('lock');cur=null;history.replaceState(null,'','#work')}
 document.getElementById('cards').addEventListener('click',e=>{const c=e.target.closest('.ccard');if(c)openCase(c.dataset.p)});
