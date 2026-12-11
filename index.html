@@ -204,30 +204,165 @@ table.piv th{text-align:center;font-size:11.5px}table.piv th small{color:var(--t
   .hstats{grid-template-columns:repeat(2,1fr)}
   nav ul{display:none}
 }
+
+/* ===== v2 redesign ===== */
+:root{--grad:linear-gradient(135deg,#2dd4bf,#60a5fa);--shadow:0 20px 50px -25px rgba(0,0,0,.6)}
+html[data-theme=light]{--bg:#f7f9fc;--bg2:#eef2f8;--panel:#ffffff;--panel2:#f1f5fa;--line:#dfe6f0;--text:#0f1b2d;--muted:#5a6b86;--shadow:0 18px 40px -24px rgba(15,27,45,.25)}
+.dash{--bg:#070d1a;--bg2:#0b1324;--panel:#101a30;--panel2:#15213b;--line:#22304f;--text:#e6ecf7;--muted:#8a9bbd;color:var(--text)}
+body{transition:background .3s,color .3s}
+html[data-theme=light] nav{background:rgba(247,249,252,.85)}
+html[data-theme=light] .job ul,html[data-theme=light] .pstory div,html[data-theme=light] .flow li{color:#334155}
+html[data-theme=light] .chips span{color:#334155}
+html[data-theme=light] .mpc:hover,html[data-theme=light] .ccard:hover{border-color:#9fb4d6}
+html[data-theme=light] .hero:before{background:radial-gradient(circle,rgba(45,212,191,.16),transparent 65%)}
+.btn.sm{padding:8px 14px;font-size:13.5px}
+.btn.ghost{border-color:transparent;color:var(--muted)}
+.btn.ghost:hover{color:var(--text)}
+nav .wrap{gap:20px}
+.navr{display:flex;align-items:center;gap:10px}
+.icon{background:var(--panel);border:1px solid var(--line);color:var(--text);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:16px;display:grid;place-items:center}
+.icon .moon{display:none}html[data-theme=light] .icon .sun{display:none}html[data-theme=light] .icon .moon{display:inline}
+.burger{display:none}
+/* hero */
+.hero{padding:72px 0 40px}
+.hgrid{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(44px,6.5vw,76px);margin:18px 0 6px;background:linear-gradient(90deg,var(--text) 40%,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(20px,2.4vw,27px);font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:16px}
+.role span{opacity:.5}
+.lead b{color:var(--text);font-weight:600}
+.hcard{position:relative;justify-self:center;width:min(360px,100%);aspect-ratio:1}
+.photo{position:absolute;inset:8%;border-radius:32px;background:var(--grad);padding:4px;box-shadow:var(--shadow);transform:rotate(-3deg)}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:28px;display:block;background:var(--panel);transform:rotate(3deg)}
+.photo .ini{display:none}
+.photo.nophoto img{display:none}
+.photo.nophoto .ini{display:grid;place-items:center;width:100%;height:100%;border-radius:28px;background:var(--panel);font-size:84px;font-weight:800;color:var(--teal);transform:rotate(3deg)}
+.float{position:absolute;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:var(--shadow);animation:bob 5s ease-in-out infinite}
+.float b{display:block;font-size:18px}.float span{font-size:12px;color:var(--muted)}
+.f1{left:-6%;top:12%}.f2{right:-8%;top:44%;animation-delay:-1.6s}.f3{left:2%;bottom:-2%;animation-delay:-3.2s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.band{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.band div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.band b{display:block;font-size:30px;letter-spacing:-.02em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.band span{font-size:13px;color:var(--muted)}
+.stack{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:22px}
+.stack span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+.stack i{font-style:normal;font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
+/* work grid */
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.shead .sub{max-width:520px}
+.warn{color:var(--amber);font-weight:600}
+.filters{display:flex;gap:8px;margin:26px 0 18px;flex-wrap:wrap}
+.filters button{background:var(--panel);border:1px solid var(--line);color:var(--muted);font:inherit;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;cursor:pointer}
+.filters button.on{background:var(--grad);color:#06101f;border-color:transparent}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ccard{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;transition:transform .25s,border-color .25s,box-shadow .25s;display:flex;flex-direction:column}
+.ccard:hover{transform:translateY(-5px);border-color:#34507f;box-shadow:var(--shadow)}
+.ccard.hide{display:none}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0b1324}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s}
+.ccard:hover .thumb img{transform:scale(1.05)}
+.thumb .tool{position:absolute;left:12px;top:12px;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(7,13,26,.8);color:#e6ecf7;border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(6px)}
+.thumb:after{content:"Open case study →";position:absolute;inset:auto 12px 12px auto;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--grad);color:#06101f;opacity:0;transform:translateY(6px);transition:.25s}
+.ccard:hover .thumb:after{opacity:1;transform:none}
+.cbody{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cbody small{color:var(--teal);font-weight:600;font-size:12px}
+.cbody h3{font-size:19px}
+.cbody p{color:var(--muted);font-size:14px;flex:1}
+.pipe{font-size:12px;font-weight:600;color:var(--text);background:var(--panel2);border-radius:8px;padding:6px 10px;margin-top:6px;width:fit-content}
+.pipe em{font-style:normal;color:var(--teal)}
+/* modal */
+body.lock{overflow:hidden}
+.modal{position:fixed;inset:0;z-index:100;background:var(--bg);overflow-y:auto;display:none}
+.modal.on{display:block;animation:fade .3s ease}
+.mbar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.mbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.mbar b{font-size:15px}.mbar small{color:var(--muted);font-weight:500;margin-left:8px}
+.mnav{display:flex;gap:8px}
+.mbody{padding:34px 0 60px}
+.modal .proj{display:none}.modal .proj.on{display:block}
+.modal .phead{margin-bottom:26px}
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:24px;overflow-x:auto}
+.diagram h5{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.dflow{display:flex;align-items:stretch;gap:0;min-width:720px}
+.dnode{flex:1;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center;position:relative}
+.dnode .di{font-size:22px;display:block;margin-bottom:4px}
+.dnode b{display:block;font-size:14px}.dnode span{font-size:12px;color:var(--muted)}
+.dnode.wip{border-style:dashed;border-color:rgba(251,191,36,.6)}
+.darr{width:54px;flex:none;display:flex;align-items:center;justify-content:center}
+.darr svg{width:54px;height:16px}
+.darr line{stroke:var(--teal);stroke-width:2;stroke-dasharray:5 5;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.darr path{fill:var(--teal)}
+/* timeline */
+.tl{position:relative;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--teal),var(--blue))}
+.job{position:relative;border-left:1px solid var(--line)}
+.job:before{content:"";position:absolute;left:-26px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--teal)}
+@media(max-width:980px){
+  .hgrid{grid-template-columns:1fr}.hcard{width:280px}
+  .band{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}
+  nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 24px}
+  nav ul.open{display:flex}nav ul li a{display:block;padding:12px 0}
+  .burger{display:grid}.navr .btn.sm{display:none}
+}
+@media(min-width:981px) and (max-width:1180px){.cards{grid-template-columns:1fr 1fr}}
+
 </style>
 </head>
 <body>
 
-<nav><div class="wrap">
+<nav id="nav"><div class="wrap">
   <a href="#top" class="brand"><span class="mono">MB</span>Mahmoud Batran</a>
-  <ul><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Dashboards</a></li><li><a href="#more">Data Science</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul id="menu"><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#more">Data Science</a></li><li><a href="#contact">Contact</a></li></ul>
+  <div class="navr">
+    <button class="icon" id="themeBtn" aria-label="Toggle light/dark theme" title="Toggle theme"><span class="sun">☀</span><span class="moon">☾</span></button>
+    <a class="btn sm primary" href="assets/Mahmoud_Batran_CV.pdf" download>Download CV</a>
+    <button class="icon burger" id="burger" aria-label="Open menu">☰</button>
+  </div>
 </div></nav>
 
-<header class="hero" id="top"><div class="wrap">
-  <span class="tag"><i></i>Analytics Engineer / Data Engineer · Cairo, Egypt · Open to opportunities</span>
-  <h1>Building the pipelines behind<br><span>decisions that move money.</span></h1>
-  <p class="lead">I'm Mahmoud Batran, an Analytics Engineer / Data Engineer. I take data from SAP and Dynamics 365, pipe it into the cloud, model it cleanly, and serve it in Power BI, Metabase and custom web apps that management uses every day.</p>
-  <div class="btns">
-    <a class="btn primary" href="#projects">View dashboards</a>
-    <a class="btn" href="#contact">Get in touch</a>
+<header class="hero" id="top"><div class="wrap hgrid">
+  <div>
+    <span class="tag"><i></i>Open to opportunities · Cairo, Egypt</span>
+    <h1>Mahmoud Batran</h1>
+    <p class="role">Analytics Engineer <span>/</span> Data Engineer</p>
+    <p class="lead">I take raw data from <b>SAP</b> and <b>Dynamics 365</b>, pipe it into the cloud, model it cleanly and serve it in <b>Power BI</b>, <b>Metabase</b> and custom web apps that management uses every day.</p>
+    <div class="btns">
+      <a class="btn primary" href="#work">View case studies →</a>
+      <a class="btn" href="assets/Mahmoud_Batran_CV.pdf" download>⬇ Download CV</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/mahmoud-batran/" target="_blank" rel="noopener">in LinkedIn</a>
+    </div>
   </div>
-  <div class="hstats">
-    <div><b>3M+</b><span>records unified in a data warehouse</span></div>
-    <div><b>−70%</b><span>manual data-prep time</span></div>
-    <div><b>18% → 6%</b><span>branch out-of-stock rate</span></div>
-    <div><b>77 → 82.2%</b><span>customer satisfaction</span></div>
+  <div class="hcard">
+    <div class="photo"><img src="assets/photo.jpg" alt="Mahmoud Batran" onerror="this.parentNode.classList.add('nophoto')"><span class="ini">MB</span></div>
+    <div class="float f1"><b>SAP → GCP</b><span>hourly pipelines</span></div>
+    <div class="float f2"><b>6</b><span>live dashboards</span></div>
+    <div class="float f3"><b>3M+</b><span>rows in a DWH</span></div>
   </div>
-</div></div></header>
+</div>
+<div class="wrap"><div class="band">
+  <div><b>3M+</b><span>records unified in a data warehouse</span></div>
+  <div><b>−70%</b><span>manual data-prep time</span></div>
+  <div><b>18% → 6%</b><span>branch out-of-stock rate</span></div>
+  <div><b>77 → 82.2%</b><span>customer satisfaction</span></div>
+</div>
+<div class="stack"><span>Stack</span><i>SAP</i><i>Dynamics 365</i><i>Google Cloud</i><i>Microsoft Fabric</i><i>SQL</i><i>Python</i><i>Power BI</i><i>Metabase</i><i>Power Automate</i><i>JavaScript</i></div>
+</div></header>
+
+<section id="work"><div class="wrap">
+  <div class="shead"><div><div class="eyebrow">Selected work</div><h2>Case studies</h2></div>
+  <p class="sub">Six projects from Tania Water and Alsanidi. Open any card to see the problem, the pipeline and a <b>live interactive dashboard</b>. <span class="warn">All figures are fake.</span></p></div>
+  <div class="filters" id="filters"><button class="on" data-f="all">All</button><button data-f="web">Web app</button><button data-f="mb">Metabase</button><button data-f="pbi">Power BI</button></div>
+  <div class="cards" id="cards">
+    <article class="ccard" data-p="pr5" data-f="web"><div class="thumb"><img src="assets/pr5.jpg" alt="Tania Sales Suite dashboard" loading="lazy"><span class="tool">Web app</span></div><div class="cbody"><small>Tania Water · Sales operations</small><h3>Tania Sales Suite</h3><p>Hourly sales vs. yesterday, target and last year across 2 business units, 9 channels and 6 regions, plus fleet KPIs.</p><div class="pipe">SAP <em>→</em> GCP <em>→</em> Web app</div></div></article>
+    <article class="ccard" data-p="pr6" data-f="mb"><div class="thumb"><img src="assets/pr6.jpg" alt="FG Stock Sufficiency dashboard" loading="lazy"><span class="tool">Metabase</span></div><div class="cbody"><small>Tania Water · Supply chain</small><h3>FG Stock Sufficiency</h3><p>Days of cover by region × SKU, urgency ranking, expected stock-out dates and replenishment to 14 days.</p><div class="pipe">SAP <em>→</em> GCP SQL <em>→</em> Metabase</div></div></article>
+    <article class="ccard" data-p="pr1" data-f="pbi"><div class="thumb"><img src="assets/pr1.jpg" alt="Sales Budget vs Actual dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Sales performance</small><h3>Sales Budget vs. Actual</h3><p>Seven pages from executive overview down to product level, covering value and units against the annual budget.</p><div class="pipe">Excel <em>→</em> Power Query <em>→</em> DAX <em>→</em> Python</div></div></article>
+    <article class="ccard" data-p="pr4" data-f="pbi"><div class="thumb"><img src="assets/pr4.jpg" alt="Daily Sales Transactions dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Sales operations</small><h3>Daily Sales Transactions</h3><p>Automated daily view of channels, branches, weekday patterns and year-over-year growth.</p><div class="pipe">D365 OData <em>→</em> Dataflow Gen2 <em>→</em> Power BI</div></div></article>
+    <article class="ccard" data-p="pr2" data-f="pbi"><div class="thumb"><img src="assets/pr2.jpg" alt="Summer Purchase Order dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Purchasing</small><h3>Summer Purchase Order</h3><p>Checks a seasonal order against last season's demand, stock and revenue before it's approved.</p><div class="pipe">D365 F&amp;O + Excel <em>→</em> Composite model</div></div></article>
+    <article class="ccard" data-p="pr3" data-f="pbi"><div class="thumb"><img src="assets/pr3.jpg" alt="Inventory Provision dashboard" loading="lazy"><span class="tool">Power BI</span></div><div class="cbody"><small>Alsanidi · Inventory</small><h3>Inventory Provision</h3><p>Sell-through of clearance stock, planned vs. actual discount and items sold below cost.</p><div class="pipe">D365 F&amp;O + Excel <em>→</em> Composite model</div></div></article>
+  </div>
+</div></section>
+
 
 <section id="about"><div class="wrap about">
   <div>
@@ -273,21 +408,50 @@ table.piv th{text-align:center;font-size:11.5px}table.piv th small{color:var(--t
   </div>
 </div></section>
 
-<section id="projects" style="background:var(--bg2)"><div class="wrap">
-  <div class="eyebrow">Featured work</div>
-  <h2>Projects &amp; interactive dashboards</h2>
-  <p class="sub">Choose a project below. Each dashboard is live: switch pages with its tabs and use the slicers to filter, just like in Power BI. <b style="color:var(--amber)">All figures are fake</b>. Layouts and logic match the original reports, but no real company data is shown.</p>
 
-  <div class="ptabs" id="ptabs">
-    <button class="on" data-proj="pr5"><span>01 · Web app</span>Tania Sales Suite<small>Tania Water · SAP → GCP</small></button>
-    <button data-proj="pr6"><span>02 · Metabase</span>FG Stock Sufficiency<small>Tania Water · SAP → GCP</small></button>
-    <button data-proj="pr1"><span>03 · Power BI</span>Sales Budget vs. Actual<small>Alsanidi · Excel → Python</small></button>
-    <button data-proj="pr4"><span>04 · Power BI</span>Daily Sales Transactions<small>Alsanidi · OData → Fabric</small></button>
-    <button data-proj="pr2"><span>05 · Power BI</span>Summer Purchase Order<small>Alsanidi · D365 + Excel</small></button>
-    <button data-proj="pr3"><span>06 · Power BI</span>Inventory Provision<small>Alsanidi · D365 + Excel</small></button>
+
+
+<section id="more"><div class="wrap">
+  <div class="eyebrow">Beyond dashboards</div>
+  <h2>Data science &amp; automation projects</h2>
+  <p class="sub">Python, machine learning and automation work delivered at Al-Sanidi.</p>
+  <div class="mp">
+    <div class="mpc"><span class="ic">🏗️</span><h4>Enterprise Data Warehouse</h4><p>Sales (2023–2025), purchases (since 2020) and inventory from Dynamics 365, Excel and SQL in one warehouse. It cut data preparation time by 70% and reporting lag by 90%, which enabled accurate monthly executive reviews.</p><div class="chips"><span>SQL Server</span><span>ETL</span><span>D365</span><span>Data modeling</span></div></div>
+    <div class="mpc"><span class="ic">📈</span><h4>Demand Forecasting Automation</h4><p>Monthly demand forecasts per product and branch using Random Forest and time-series models. They feed stock allocation and supply planning and reduced stock-outs across branches.</p><div class="chips"><span>Python</span><span>scikit-learn</span><span>Time series</span></div></div>
+    <div class="mpc"><span class="ic">💬</span><h4>Customer Sentiment Analysis</h4><p>Arabic + English pipeline on 2K+ Google reviews. It classifies satisfaction and routes issues to the responsible department, lifting satisfaction from 77% to 82.2%.</p><div class="chips"><span>BERT</span><span>CAMeL Tools</span><span>NLP</span></div></div>
+    <div class="mpc"><span class="ic">🕸️</span><h4>Competitor Market Intelligence</h4><p>Automated scraping of 10K+ competitor products (price, discount, description, images) to support pricing strategy and strengthen supplier negotiations.</p><div class="chips"><span>Playwright</span><span>BeautifulSoup</span><span>Requests</span></div></div>
+    <div class="mpc"><span class="ic">🏷️</span><h4>Promotion &amp; Discount Analytics</h4><p>Linked discount levels to sales uplift and ROI by campaign, improving promotional decision accuracy by 15%.</p><div class="chips"><span>Power BI</span><span>Python</span><span>ROI analysis</span></div></div>
+    <div class="mpc"><span class="ic">📦</span><h4>Slow-Moving Inventory &amp; Suppliers</h4><p>Flagged slow-moving SKUs, overstock ratios and supplier delays, which helped reduce stagnant inventory by 12% and made supplier evaluation more transparent.</p><div class="chips"><span>Power BI</span><span>DAX</span><span>Supplier KPIs</span></div></div>
   </div>
+</div></section>
 
-  <!-- ============ PROJECT 5 : TANIA SALES SUITE ============ -->
+<section id="education" style="background:var(--bg2)"><div class="wrap">
+  <div class="edu">
+    <div><div class="eyebrow">Education</div><h2>Bachelor of Computer Science</h2><p class="sub">Kafr Elsheikh University · 2019 – 2023</p>
+      <div class="eyebrow" style="margin-top:26px">Languages</div><div class="chips" style="margin-top:8px"><span>Arabic · Native</span><span>English · Intermediate</span></div></div>
+    <div><div class="eyebrow">Certificates</div>
+      <ul class="certs"><li><b>ITI Summer Training: Python / Django</b><span>2022</span></li><li><b>Database Fundamentals</b><span>Mahara Tech · 2022</span></li><li><b>Intro to Data Science &amp; ML</b><span>Edraak · 2021</span></li><li><b>Intro to AI</b><span>Edraak · 2021</span></li><li><b>Intro to Microsoft Excel</b><span>Coursera · 2021</span></li></ul></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <div class="eyebrow">Contact</div>
+    <h2>Let's build your next data pipeline.</h2>
+    <p class="sub" style="margin:0 auto">Open to Analytics Engineer / Data Engineer roles, freelance data projects and consulting · based in Cairo, Egypt.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:Mbatran2030@gmail.com">✉ Mbatran2030@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/mahmoud-batran/" target="_blank">LinkedIn</a>
+      <a class="btn" href="https://github.com/MahmoudBatran" target="_blank">GitHub</a>
+      <a class="btn" href="assets/Mahmoud_Batran_CV.pdf" download>⬇ CV (PDF)</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="mbar"><div class="wrap"><b id="mtitle"></b><div class="mnav"><button class="icon" id="mprev" aria-label="Previous case">←</button><button class="icon" id="mnext" aria-label="Next case">→</button><button class="icon" id="mclose" aria-label="Close">✕</button></div></div></div>
+  <div class="mbody"><div class="wrap">
+<!-- ============ PROJECT 5 : TANIA SALES SUITE ============ -->
   <div class="proj" id="pr5">
     <div class="phead">
       <div><span class="num">SALES OPERATIONS · CLIENT: TANIA WATER</span><h3>Tania Sales Suite: Live Sales Web App</h3>
@@ -682,45 +846,9 @@ table.piv th{text-align:center;font-size:11.5px}table.piv th small{color:var(--t
       <div class="dfoot"><span>⚠ Demo data: all numbers are fake</span><span>Original built in Power BI · recreated for web</span></div>
     </div>
   </div>
-</div></section>
 
-
-<section id="more"><div class="wrap">
-  <div class="eyebrow">Beyond dashboards</div>
-  <h2>Data science &amp; automation projects</h2>
-  <p class="sub">Python, machine learning and automation work delivered at Al-Sanidi.</p>
-  <div class="mp">
-    <div class="mpc"><span class="ic">🏗️</span><h4>Enterprise Data Warehouse</h4><p>Sales (2023–2025), purchases (since 2020) and inventory from Dynamics 365, Excel and SQL in one warehouse. It cut data preparation time by 70% and reporting lag by 90%, which enabled accurate monthly executive reviews.</p><div class="chips"><span>SQL Server</span><span>ETL</span><span>D365</span><span>Data modeling</span></div></div>
-    <div class="mpc"><span class="ic">📈</span><h4>Demand Forecasting Automation</h4><p>Monthly demand forecasts per product and branch using Random Forest and time-series models. They feed stock allocation and supply planning and reduced stock-outs across branches.</p><div class="chips"><span>Python</span><span>scikit-learn</span><span>Time series</span></div></div>
-    <div class="mpc"><span class="ic">💬</span><h4>Customer Sentiment Analysis</h4><p>Arabic + English pipeline on 2K+ Google reviews. It classifies satisfaction and routes issues to the responsible department, lifting satisfaction from 77% to 82.2%.</p><div class="chips"><span>BERT</span><span>CAMeL Tools</span><span>NLP</span></div></div>
-    <div class="mpc"><span class="ic">🕸️</span><h4>Competitor Market Intelligence</h4><p>Automated scraping of 10K+ competitor products (price, discount, description, images) to support pricing strategy and strengthen supplier negotiations.</p><div class="chips"><span>Playwright</span><span>BeautifulSoup</span><span>Requests</span></div></div>
-    <div class="mpc"><span class="ic">🏷️</span><h4>Promotion &amp; Discount Analytics</h4><p>Linked discount levels to sales uplift and ROI by campaign, improving promotional decision accuracy by 15%.</p><div class="chips"><span>Power BI</span><span>Python</span><span>ROI analysis</span></div></div>
-    <div class="mpc"><span class="ic">📦</span><h4>Slow-Moving Inventory &amp; Suppliers</h4><p>Flagged slow-moving SKUs, overstock ratios and supplier delays, which helped reduce stagnant inventory by 12% and made supplier evaluation more transparent.</p><div class="chips"><span>Power BI</span><span>DAX</span><span>Supplier KPIs</span></div></div>
-  </div>
-</div></section>
-
-<section id="education" style="background:var(--bg2)"><div class="wrap">
-  <div class="edu">
-    <div><div class="eyebrow">Education</div><h2>Bachelor of Computer Science</h2><p class="sub">Kafr Elsheikh University · 2019 – 2023</p>
-      <div class="eyebrow" style="margin-top:26px">Languages</div><div class="chips" style="margin-top:8px"><span>Arabic · Native</span><span>English · Intermediate</span></div></div>
-    <div><div class="eyebrow">Certificates</div>
-      <ul class="certs"><li><b>ITI Summer Training: Python / Django</b><span>2022</span></li><li><b>Database Fundamentals</b><span>Mahara Tech · 2022</span></li><li><b>Intro to Data Science &amp; ML</b><span>Edraak · 2021</span></li><li><b>Intro to AI</b><span>Edraak · 2021</span></li><li><b>Intro to Microsoft Excel</b><span>Coursera · 2021</span></li></ul></div>
-  </div>
-</div></section>
-
-<section id="contact"><div class="wrap">
-  <div class="contact">
-    <div class="eyebrow">Contact</div>
-    <h2>Let's build your next data pipeline.</h2>
-    <p class="sub" style="margin:0 auto">Open to Analytics Engineer / Data Engineer roles, freelance data projects and consulting · based in Cairo, Egypt.</p>
-    <div class="btns">
-      <a class="btn primary" href="mailto:Mbatran2030@gmail.com">✉ Mbatran2030@gmail.com</a>
-      <a class="btn" href="https://www.linkedin.com/in/mahmoud-batran/" target="_blank">LinkedIn</a>
-      <a class="btn" href="https://github.com/MahmoudBatran" target="_blank">GitHub</a>
-    </div>
-  </div>
-</div></section>
-
+  </div></div>
+</div>
 <footer>© 2026 Mahmoud Batran · Dashboards recreate client work for Alsanidi and Tania Water. All figures shown are fake.</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.1/dist/chart.umd.min.js"></script>
@@ -1220,12 +1348,39 @@ render.d6=()=>{
   document.getElementById('d6cr').innerHTML=`<table class="piv"><thead><tr><th>Region</th>${cats.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${regs.map(ri=>`<tr><td><b>${REG6[ri]}</b></td>${cats.map(c=>{const r=d6.filter(x=>x.ri===ri&&x.cat===c);const d=dosOf(sum(r,x=>x.stock),sum(r,x=>x.ads));const b=band(d);return`<td style="background:${b[1]}${d===null?'':'cc'};color:${d===null?'#8a9bbd':'#06101f'};font-weight:700;text-align:center">${d===null?'·':d}</td>`}).join('')}</tr>`).join('')}</tbody></table>`;
 };
 
-const shown=new Set();
-function showProj(id){document.querySelectorAll('#ptabs button').forEach(b=>b.classList.toggle('on',b.dataset.proj===id));
-  document.querySelectorAll('.proj').forEach(p=>p.classList.toggle('on',p.id===id));
-  const d=document.querySelector('#'+id+' .dash').id;render[d]();}
-document.getElementById('ptabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showProj(b.dataset.proj)});
-showProj('pr5');
+/* ===== v2: theme, menu, filters, case-study modal ===== */
+(function(){try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}})();
+document.getElementById('themeBtn').onclick=()=>{const h=document.documentElement;const t=h.dataset.theme==='light'?'dark':'light';h.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}};
+const menu=document.getElementById('menu');document.getElementById('burger').onclick=()=>menu.classList.toggle('open');menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.ccard').forEach(c=>c.classList.toggle('hide',b.dataset.f!=='all'&&c.dataset.f!==b.dataset.f))});
+const FLOWS={
+ pr5:[['🗄️','SAP','Billing documents'],['☁️','GCP ingest & store','Hourly extracts'],['🧹','Transform & clean','De-dup · cases · targets'],['📐','Business logic','Truck avg · drop size'],['🖥️','Web app','JS dashboard · SSO']],
+ pr6:[['🗄️','SAP','Stock + net sales'],['☁️','GCP storage','Daily extracts'],['🧮','SQL transforms','14-day ADS · DOS'],['🚦','Urgency logic','Stock-out · replenish'],['📊','Metabase','3 linked tabs']],
+ pr1:[['📑','Excel exports','Sales · budget · products'],['🔧','Power Query','Clean · unpivot · map'],['⭐','Star schema + DAX','Achievement · variance'],['📊','Power BI','7 pages'],['🐍','Python pipeline','In progress',1]],
+ pr4:[['🗄️','D365 OData','Sales transactions'],['🌊','Dataflow Gen2','Fabric · Power Query'],['⏱️','Incremental refresh','RangeStart / RangeEnd'],['🔁','Scheduled','Daily, automatic'],['📊','Power BI','7 pages']],
+ pr2:[['🗄️','D365 F&O','Sales · stock · items'],['📄','Excel sheets','Proposed order · costs'],['🔗','Composite model','Shared item keys'],['🧮','DAX','Coverage · gap · YoY'],['📊','Power BI','2 pages']],
+ pr3:[['🗄️','D365 F&O','Sales · on-hand · cost'],['📄','Excel sheets','Provision allocation'],['🔗','Composite model','Joined on item keys'],['🧮','DAX','Sell-through · discount'],['📊','Power BI','3 pages']]};
+const arrow='<div class="darr"><svg viewBox="0 0 54 16"><line x1="2" y1="8" x2="44" y2="8"/><path d="M44 3 L52 8 L44 13 Z"/></svg></div>';
+document.querySelectorAll('.modal .proj').forEach(p=>{const f=FLOWS[p.id];if(!f)return;const d=document.createElement('div');d.className='diagram';
+  d.innerHTML='<h5>Pipeline</h5><div class="dflow">'+f.map(n=>`<div class="dnode${n[3]?' wip':''}"><span class="di">${n[0]}</span><b>${n[1]}</b><span>${n[2]}</span></div>`).join(arrow)+'</div>';
+  p.insertBefore(d,p.querySelector('.dash'))});
+const ORDER=[...document.querySelectorAll('.ccard')].map(c=>c.dataset.p);
+const modal=document.getElementById('modal');let cur=null;
+function openCase(id,push){cur=id;const card=document.querySelector(`.ccard[data-p=${id}]`);
+  document.getElementById('mtitle').innerHTML=card.querySelector('h3').textContent+'<small>'+card.querySelector('small').textContent+'</small>';
+  modal.querySelectorAll('.proj').forEach(p=>p.classList.toggle('on',p.id===id));
+  modal.classList.add('on');document.body.classList.add('lock');modal.scrollTop=0;
+  const d=document.querySelector('#'+id+' .dash').id;requestAnimationFrame(()=>render[d]());
+  if(push!==false)history.replaceState(null,'','#case-'+id);}
+function closeCase(){modal.classList.remove('on');document.body.classList.remove('lock');cur=null;history.replaceState(null,'','#work')}
+document.getElementById('cards').addEventListener('click',e=>{const c=e.target.closest('.ccard');if(c)openCase(c.dataset.p)});
+document.getElementById('mclose').onclick=closeCase;
+document.getElementById('mprev').onclick=()=>openCase(ORDER[(ORDER.indexOf(cur)+ORDER.length-1)%ORDER.length]);
+document.getElementById('mnext').onclick=()=>openCase(ORDER[(ORDER.indexOf(cur)+1)%ORDER.length]);
+document.addEventListener('keydown',e=>{if(!cur)return;if(e.key==='Escape')closeCase();if(e.key==='ArrowRight'&&!/SELECT|INPUT/.test(document.activeElement.tagName))document.getElementById('mnext').click();if(e.key==='ArrowLeft'&&!/SELECT|INPUT/.test(document.activeElement.tagName))document.getElementById('mprev').click()});
+const h=location.hash.match(/^#case-(pr\d)$/);if(h)openCase(h[1],false);
 </script>
 </body>
 </html>
